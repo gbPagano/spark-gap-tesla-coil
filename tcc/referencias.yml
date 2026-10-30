@@ -10,6 +10,271 @@
 # Comentários guardam origem e pendências sem entrar na referência final.
 # date = publicação; url.date = acesso. Omitir dados não confirmados.
 
+# === Materiais alternativos para RSG: pesquisa em 29/10/2026 ===
+
+# Origem: busca comercial de suporte para motor 795 nesta conversa.
+# Leitura: descricao comercial retornada pela busca, nao ficha dimensional.
+# Finalidade: identificar placa de montagem comercial para 775/795, 52 x 52 x 3 mm.
+# Pendencias: conferir furacao, ressalto, acesso e compatibilidade com motor comprado;
+# sem qualificacao de carga, vibracao ou seguranca para nosso rotor.
+bulkman3d-suporte-motor-775-795:
+  type: Web
+  author: { name: "Bulkman 3D" }
+  title: "DC Motor 775/795 Motor Mount Plate"
+  language: en
+  url: { value: "https://bulkman3d.com/product/dc-motor-775-795-motor-mount-plate/", date: 2026-10-29 }
+
+# Origem: pesquisa de retencao comercial para haste movel, 29/10/2026.
+# Leitura: ficha K0612 do fabricante, PDF 3 paginas (terceira sem conteudo
+# tecnico), inclusive desenho e linha K0612.00401; hospedagem AFT Fasteners.
+# Finalidade: colar bipartido de furo 4 mm, D2 16, B 9, envelope R 20,7.
+# Pendencias: forca axial e torque de aperto aplicaveis, RPM orbital/transversal,
+# contato com tungstenio real e isolacao. Ficha exige eixo h11; temperatura
+# declarada nao e qualificacao do RSG. Sem preco/estoque nacional confirmados.
+kipp-k0612-colares-bipartidos:
+  type: Web
+  author: { name: "KIPP Inc." }
+  title: "K0612: Shaft collars two-piece"
+  language: en
+  url: { value: "https://www.aftfasteners.com/content/K0612-Datasheet-14863-Shaft-collars-two-piece-enUS.pdf", date: 2026-10-29 }
+
+# Origem: mesma pesquisa. Leitura: descricao e dimensoes HTML do fornecedor.
+# Finalidade: identificar pinca ER11 de 4 mm e necessidade de porca/porta-pinca.
+# Pendencias: retencao axial, montagem transversal e isolamento; nao assumir
+# faixa generica da familia como capacidade de uma pinca individual.
+btfixo-pinca-er11:
+  type: Web
+  author: { name: "BTfixo" }
+  title: "Pinça ER11"
+  language: pt-BR
+  url: { value: "https://www.btfixo.com.br/pinca-er11/p", date: 2026-10-29 }
+
+# Origem: mesma pesquisa; descricao/especificacoes/preco HTML consultados.
+# Finalidade: disponibilidade nacional de pinca ER11 4 mm, 11,5 x 18 mm.
+# Preco observado: R$ 22,50 somente a pinca, sem porca/porta-pinca/frete.
+# Pendencias: custo do conjunto, passagem da haste longa e retencao axial.
+precisaofresas-er11-4mm:
+  type: Web
+  author: { name: "Precisão Fresas CNC" }
+  title: "Pinça ER11 com Furo de 4mm - Spindle e Eixos porta pinça"
+  language: pt-BR
+  url: { value: "https://www.precisaofresas.com.br/produtos/pinca-er11-com-furo-de-4mm-spindle-e-eixos-porta-pinca/", date: 2026-10-29 }
+
+# Origem: mesma pesquisa; pagina comercial original lida.
+# Finalidade: pinca de cobre propria para tungstenio 4 mm, 50 mm de comprimento.
+# Preco observado: R$ 5,00; nao e conjunto completo de fixacao nem rated para giro.
+# Pendencias: corpo/atuador compativeis, passagem traseira, envelope e forca de
+# retencao. Soldagem TIG nao equivale a carga centrifuga ou corrente RF de RSG.
+servimig-pinca-tig-4mm:
+  type: Web
+  author: { name: "Servimig" }
+  title: "Pinça Tig 4,0mm - 5/32 - 5cm - 54n20 - Tochas 26 -17 -18 -350"
+  language: pt-BR
+  url: { value: "https://www.servimig.com.br/products/pinca-tig-4-0mm-tc214-54n20-para-tocha-tig-26-17-18-350", date: 2026-10-29 }
+
+# Origem: mesma pesquisa; pagina comercial original lida. Finalidade: mostrar
+# que a pinca TIG avulsa exige corpo/porta-pinca e mecanismo de aperto.
+# Preco observado R$ 9,00, sem outros componentes/frete. Pendencias: interface,
+# atuacao e dimensoes completas; anuncio nao qualifica fixacao em rotor.
+servimig-porta-pinca-tig-4mm:
+  type: Web
+  author: { name: "Servimig" }
+  title: "Difusor de Gas 4,0mm - 5/32 - 5cm - 406488 - Tochas 26 -17 -18 -350"
+  language: pt-BR
+  url: { value: "https://www.servimig.com.br/products/porta-pinca-difusor-tig-4-0mm-tb064-406488-para-tocha-tig-26-17-18-350", date: 2026-10-29 }
+
+# Origem: mesma pesquisa; texto original lido, sem auditar suas contas/tabelas
+# ou adotar ensaio com balanca, cola, abrasao ou espessura informal de caixa.
+# Finalidade: o proprio construtor alerta sobre deslizamento e degradacao e
+# sugere colares. Nao e validacao dos colares KIPP ou do nosso conjunto.
+blake-propeller-safety:
+  type: Web
+  author: "Blake, Terry"
+  title: "Propeller Gap Safety Issues"
+  language: en
+  url: { value: "http://www.tb3.com/tesla/sparkgaps/safety.html", date: 2026-10-29 }
+
+# Origem: mesma pesquisa; mensagem original lida, proposta citada distinguida
+# de ensaio. Finalidade: precedente de colar capturado em alojamento do cubo;
+# discute alternativa com clamp integrado. Pendencias: sem desenho/arquivo
+# Word recuperado, calculo ou qualificacao; proposta nao comprova seguranca.
+# Pasta February, mas mensagem datada de 27/01/2003 no cabecalho.
+broker2003-propeller-clamp:
+  type: Post
+  author: "Broker, Mark"
+  title: 'Re: Terry - "Improved" propeller gap design'
+  date: 2003-01-27
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2003/February/msg00834.html", date: 2026-10-29 }
+
+# Origem: pesquisa solicitada de cantoneiras comerciais para os fixos do RSG.
+# Leitura: descricao/ficha comercial HTML; dimensoes dos desenhos nao auditadas.
+# Finalidade: localizar suporte pronto de aco, nao eletrodo de descarga.
+# Consulta 29/10/2026: R$ 7,80/un, sem frete; preco/estoque podem mudar.
+# Pendencias: espessura, rigidez, contato eletrico, aquecimento RF, isolacao,
+# ajuste e compatibilidade geometrica. Nao especificado pelo fabricante para RSG.
+ipc-cantoneira-aco-base40:
+  type: Web
+  author: { name: "IPC Comercial" }
+  title: "Cantoneira em Aço Furo de 8 mm - Galvanizado - 90 Graus - Perfil 40"
+  language: pt-BR
+  url: { value: "https://www.ipccomercial.com.br/perfil-de-aluminio/cantoneiras/cantoneira-em-aco-galvanizado-90-graus-perfil-40-x-40-p", date: 2026-10-29 }
+
+# Origem: mesma pesquisa; leitura de descricao/ficha comercial HTML.
+# Finalidade: alternativa pronta em aluminio injetado, canal nominal de 8 mm.
+# Consulta 29/10/2026: R$ 6,20/un, sem frete; nao e cotacao garantida.
+# Pendencias: liga/acabamento, medidas completas, apoio das porcas/arruelas,
+# rigidez, comportamento termico/RF e afastamentos. Produto para perfis
+# estruturais, sem qualificacao declarada para alta tensao ou porta-eletrodo.
+ipc-cantoneira-aluminio-base30:
+  type: Web
+  author: { name: "IPC Comercial" }
+  title: "Cantoneira em Alumínio Injetado - 90 Graus - Perfil 30 x 30"
+  language: pt-BR
+  url: { value: "https://www.ipccomercial.com.br/perfil-de-aluminio/base-30/cantoneira-em-aluminio-injetado-90-graus-perfil-30-x-30-p", date: 2026-10-29 }
+
+# Origem: pesquisa de simplificação para cubo isolante sem disco (29/10/2026).
+# Leitura: texto original da mensagem, incluindo distinção entre crítica e
+# mensagem anterior citada. Finalidade: risco de expulsão da haste em rotor
+# tipo propeller, retenção só por atrito/prisioneiro, fluência e aquecimento.
+# Pendências: análise quantitativa da geometria atual; não adotar dimensões
+# de contenção sugeridas informalmente como especificação validada.
+# A pasta do arquivo diz February, mas o cabeçalho data a mensagem em janeiro.
+hanson2003-propeller-retention:
+  type: Post
+  author: "Hanson, Scott"
+  title: "Re: My first ARSG, or a Dangerous Design?"
+  date: 2003-01-23
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2003/February/msg00706.html", date: 2026-10-29 }
+
+# Origem: busca solicitada de RSG com impressão 3D e materiais alternativos.
+# Leitura: texto original da resposta #3 (21/10/2022), sem analisar anexos/vídeos.
+# Finalidade: precedente efetivamente tentado de disco impresso; autor relata
+# amarelecimento e fragilização, atribuídos por ele ao UV, e troca por madeira.
+# Pendências: filamento, parâmetros, RPM, duração e causa da degradação não
+# estabelecidos. Relato não qualifica madeira nem qualquer polímero impresso.
+mathieuthm2022-rsg-materiais:
+  type: Post
+  author: { name: "Mathieu thm" }
+  title: "Re: My Triple MOTs Tesla Coil"
+  date: 2022-10-21
+  language: en
+  parent: { type: Thread, title: "High Voltage Forum" }
+  url: { value: "https://highvoltageforum.net/index.php?msg=16380", date: 2026-10-29 }
+
+# Origem: mesma pesquisa. Página original bloqueou acesso (HTTP 403);
+# título, perfil e descrição recuperados pelo índice de busca.
+# Finalidade: localizar CAD/STL de RSG para esmeril de bancada; isso não
+# comprova operação. Pendências: filamento, peças efetivamente impressas,
+# retenção, RPM e ensaios; não adotar PLA sugerido por agregador como fato.
+johndoe2024-rotary-spark-gap:
+  type: Web
+  author: { name: "JohnDoe" }
+  title: "Rotary Spark Gap"
+  language: en
+  url: { value: "https://www.printables.com/model/832763-rotary-spark-gap", date: 2026-10-29 }
+
+# Origem: mesma pesquisa; texto da página original lido, fotos não analisadas.
+# Finalidade: exemplos de placa fenólica e suporte central em polietileno
+# para haste transversal, distinguindo peças feitas de propostas em andamento.
+# Pendências: grau dos polímeros, retenção, RPM reais e validação independente;
+# motor anunciado a 18000 RPM sem carga não é rotor aprovado nessa velocidade.
+blake-rotary-spark-gaps-misc:
+  type: Web
+  author: "Blake, Terry"
+  title: "Rotary Spark Gaps"
+  language: en
+  url: { value: "http://www.tb3.com/tesla/sparkgaps/misc/sparkgaps.html", date: 2026-10-29 }
+
+# Origem: mesma pesquisa; mensagem encaminhada original lida integralmente.
+# Finalidade: opinião de construtor sobre policarbonato (Lexan), aquecimento
+# e soltura dos eletrodos, e advertência contra acrílico; não é ensaio normativo.
+# Pendências: grau, geometria e condições transferíveis ao projeto atual.
+# Publicação do encaminhamento em 03/08; mensagem interna datada de 02/08.
+wingate1997-rotary-gap:
+  type: Post
+  author: "Wingate, Edward J."
+  title: "FW: Rotary Gap"
+  date: 1997-08-03
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/1997/august/msg00089.html", date: 2026-10-29 }
+
+# Origem: mesma pesquisa; apenas texto indexado da página, HTTP 403 no original.
+# Finalidade: precedente descrito de disco em "fiber bachelite", não inferir
+# reforço/grau comercial. Pendências: recuperar original, ficha e condições;
+# procedimentos de montagem e RPM do relato não são recomendações de segurança.
+denicolai-rotating-spark-gap:
+  type: Web
+  author: "Denicolai, Marco"
+  title: "Rotating Spark Gap"
+  language: en
+  url: { value: "https://www.eltem.fi/rsg.html", date: 2026-10-29 }
+
+# Origem: consulta sobre aquecimento dos eletrodos móveis (29/10/2026).
+# Leitura: somente trecho indexado; a página original respondeu HTTP 403 nas
+# duas tentativas. Finalidade: registro de que, segundo o autor, os fixos
+# precisam de dissipador e os móveis "usually don't get even sensibly warm".
+# Pendências: recuperar o original e o contexto completo; não é medição nossa,
+# não cobre nossa geometria, potência ou regime e não deve virar garantia.
+denicolai-thor-guidelines:
+  type: Web
+  author: "Denicolai, Marco"
+  title: "Project Thor design guidelines"
+  language: en
+  url: { value: "https://www.eltem.fi/thorguid.htm", date: 2026-10-29 }
+
+# Origem: busca por dados quantitativos de erosão de eletrodos (29/10/2026).
+# Leitura: apenas resumo e metadados do repositório institucional; o texto
+# completo é pago na IEEE e NÃO foi consultado. Finalidade: apontar a única
+# fonte sistemática localizada, que investiga erosão e vida útil com alumínio,
+# latão e aço inoxidável a 35 kV em ar a pressão atmosférica (RSG MkIII).
+# Pendências: obter o PDF e extrair taxas, condições e incertezas antes de
+# citar qualquer número; o resumo não autoriza conclusão sobre nossos materiais.
+koutsoubis2024-rotary-spark-gap:
+  type: Article
+  author: ["Koutsoubis, John M.", "MacGregor, Scott J."]
+  title: "Rotary spark gap switches for pulsed power applications"
+  date: 2024-09-19
+  page-range: 1-4
+  language: en
+  serial-number: { doi: "10.1109/ichve61955.2024.10676091" }
+  parent:
+    type: Proceedings
+    title: "2024 IEEE International Conference on High Voltage Engineering and Applications (ICHVE)"
+    publisher: "IEEE"
+  url: { value: "https://pureportal.strath.ac.uk/en/publications/rotary-spark-gap-switches-for-pulsed-power-applications/", date: 2026-10-29 }
+
+# === Fornecedores de laminados isolantes: consulta de disponibilidade ===
+
+# Origem: pesquisa de alternativas nacionais ao G10 para o RSG (29/10/2026).
+# Finalidade: localizar fabricação sob encomenda em TVE G10/FR4.
+# Leitura: página institucional HTML; não foram consultados ensaios ou datasheets.
+# Pendências: ficha técnica do grau/lote, venda de retalho, preço e usinagem;
+# oferta comercial não qualifica o material ou o rotor para operação.
+mcsindustrial-laminados:
+  type: Web
+  author: { name: "MCS Industrial" }
+  title: "Fabricante de Tubos, Tarugos, Buchas, Chapas e peças especiais em Fenolite, Celeron e Fibra de Vidro com Epoxy"
+  language: pt-BR
+  url: { value: "https://www.mcsindustrial.com.br/", date: 2026-10-29 }
+
+# Origem: mesma pesquisa de fornecedores nacionais (29/10/2026).
+# Finalidade: localizar chapas e peças usinadas em laminados de fibra de vidro.
+# Leitura: página HTML da categoria, incluindo menções G10/FR4 e fornecimento
+# conforme desenho; não houve leitura de ficha técnica nem contato comercial.
+# Pendências: confirmar tecido/resina/grau, propriedades, espessuras, quantidade
+# mínima e orçamento. Descrição genérica não aprova uso como rotor de RSG.
+eletrisol-fibra-vidro:
+  type: Web
+  author: { name: "Eletrisol" }
+  title: "Fibra de vidro"
+  language: pt-BR
+  url: { value: "https://eletrisol.com.br/pt_br/produtos/fibra-vidro", date: 2026-10-29 }
+
 # === Trabalhos correlatos: docs/trabalhos-correlatos.md e fundamentacao.md ===
 
 # Q06 — relato técnico; PDF p. 1–7, atualização em 24/08/2006.
@@ -65,6 +330,20 @@ queiroz2006:
 # capacitor, espiral plana e conversão da adaptação de Wheeler; exemplo
 # de 9 espiras/85,8 µH usado como teste numérico. Não importar 100 nF da Thor,
 # circuito trifásico, folgas ou filtro empírico como projeto para os LG.
+# Reconsulta ballast/dobrador (25/10/2026): §2.5.1, p. 13, e §3.3,
+# p. 18–19, por extração do PDF original. A alternativa convencional simulada
+# usa indutores de limitação/reator de carga; a fonte selecionada para Thor
+# é conversor ressonante de alta frequência. Não confundir a alternativa
+# simulada com construção de fonte de dois MOTs ou ausência de controle de carga.
+# Revisão MMC/RSG: §§3.2–3.4, p. 18–21; §4.4, p. 26–27; §6.2.2,
+# p. 65–66; §§6.3.2–6.4, p. 71–75, reconsultados no PDF original.
+# Figs. 55–56 e eqs. 6-74/6-75 conferidas visualmente. Finalidade: distinguir
+# escolha prática de 100 nF, limite de potência da fonte CC e modelo de arco
+# ajustado às medições. O modelo de pulso único exclui fonte/filtro/streamers.
+# Não é nova leitura integral nem uma associação MMC dimensionada para os LG.
+# Motores (29/10/2026): §3.2, p. 18, reconsultado por extração do PDF
+# original: motor CA de 1 hp, 2850 rpm/230 V/50 Hz e inversor de frequência;
+# 12 oportunidades/volta. Não importar potência, rotor ou eletrodos para nós.
 denicolai2001:
   type: Thesis
   author: "Denicolai, Marco"
@@ -75,7 +354,7 @@ denicolai2001:
   location: "Espoo"
   publisher: { name: "Helsinki University of Technology", location: "Espoo" }
   language: en
-  url: { value: "https://www.eltem.fi/lthesis.pdf", date: 2026-10-12 }
+  url: { value: "https://www.eltem.fi/lthesis.pdf", date: 2026-10-28 }
 # Registro: https://research.aalto.fi/en/publications/tesla-transformer-for-experimentation-and-research/
 
 # C14 — autoria da folha de rosto: Richard Miles, não Ross M.
@@ -137,6 +416,10 @@ voitkans2014:
 # PDF institucional: Tabela 1 contém cálculos, com número de espiras diferente
 # no WinTesla. Síntese de construção/aplicação limitada aos trechos dos
 # caps. 3–5 já examinados; não se afirma ausência universal de medições.
+# Reconsulta ballast/dobrador (25/10/2026): URL do PDF retornou HTML;
+# registro institucional apresenta solicitação de cópia. Sem novo acesso ao
+# texto/esquema, não se afirmou presença/ausência de ballast ou dobrador.
+# Não houve contato/solicitação de cópia. Leituras anteriores preservadas.
 silva-soares2024:
   type: Thesis
   author: ["Silva Júnior, José Eurípedes Paulino da", "Soares, Pablo Anastácio"]
@@ -206,6 +489,17 @@ tanwar2024:
 # tensão RF admissível ou margem para falha de disparo. Não importar a
 # descrição incorreta de raio médio como diferença entre raios, nem garantia
 # de ausência de arco em primário plano. Dimensionamento dos LG permanece aberto.
+# Reconsulta ballast/dobrador (25/10/2026): §3.4, p. 43–45, por extração.
+# NST: máximos de 15 kV em vazio/60 mA em curto; driver descrito com filtro RC,
+# gaps e variac, sem ballast separado ou dobrador nessa descrição. Limitação
+# do NST não é evidência de limitação equivalente dos MOTs; não copiar filtro.
+# Revisão MMC/RSG: §§3.2, 3.3.4–3.4, p. 21–22 e 38–45; §4.1,
+# p. 76–78, reconsultados. Fig. 3.14/p. 40 também conferida na imagem.
+# O autor escolhe 120 Hz para comparar topologias, consulta o gráfico de
+# Tilbury p. 167 e realiza 25 nF com 36 CDE, não otimiza todo BPS possível.
+# A soma de 24 kV CC não substitui qualificação RF. RMS com correção de janela
+# pressupõe zero fora do trecho para a grandeza considerada; nossa recarga
+# não deve ser descartada do RMS total sem justificativa. Consulta dirigida.
 wasatonic2013:
   type: Thesis
   author: "Wasatonic, Eric B."
@@ -215,7 +509,7 @@ wasatonic2013:
   organization: "The Pennsylvania State University"
   publisher: "The Pennsylvania State University"
   language: en
-  url: { value: "https://eric-wasatonic.squarespace.com/s/Comparison-of-Tesla-Coil-Driver-Topologies.pdf", date: 2026-10-12 }
+  url: { value: "https://eric-wasatonic.squarespace.com/s/Comparison-of-Tesla-Coil-Driver-Topologies.pdf", date: 2026-10-28 }
 
 # O23 — DRSSTC; ensaio a 15 Vcc sem descarga, não demonstra meta de 1 m.
 # Capítulo 2 (19/10/2026): página integral da editora consultada, sobretudo
@@ -564,6 +858,10 @@ roys1995:
   parent: { type: Thread, title: "Tesla Coil Mailing List" }
   url: { value: "https://www.pupman.com/listarchives/1995/december/msg00024.html", date: 2026-10-12 }
 
+# Revisão MMC/RSG: guia textual reconsultado e confrontado com lau-mmc,
+# lau-gap-simulation e lau-synchronous-gap. Regra LTR 1,5–2 é recomendação de
+# construtor; critério simplificado de tensão por sqrt(2)*Vrms não basta para
+# sobretensões de recarga, como outras páginas do próprio autor esclarecem.
 lau-design:
   type: Web
   author: "Lau, Gary"
@@ -679,6 +977,11 @@ eevblog-wire-thread:
 # 6" × 24", ~1,3 kg de fio (exemplo com 0,71 mm) e vedação explícita a emenda
 # no meio do enrolamento. Pendência: o número não é do AWG 24; recalcular por
 # bitola antes de usar como regra quantitativa.
+# Reconsulta em 23/10/2026, seção Varnishing: relata 16 demãos espessas de
+# poliuretano transparente e adota desaparecimento dos sulcos como guia.
+# Finalidade: mostrar dependência do produto/acabamento, não prescrever esse
+# número para o poliéster Lacktherm 1303. Relato de construtor, sem ensaio
+# comparativo de espessura ou validação dielétrica; aquecimento causou bolhas.
 deepfriedneon-secondary:
   type: Web
   author: "DeepFriedNeon"
@@ -802,6 +1105,14 @@ wilson-design-construction:
 # associações, multiplicadores ou materiais de isolação descritos no relato.
 # MOD.2.3 (22/10/2026): texto reconsultado para distinguir saída pulsada do
 # dobrador de barramento CC estabilizado; esquema em imagem não auditado.
+# Reconsulta ballast/dobrador (25/10/2026): texto de MOTDOC reconsultado;
+# dois dobradores de meia onda, saída descrita como ~12 kV em pulsos de 60 Hz.
+# Resistores de saída apresentados como proteção RF; não comprovar por eles
+# limitação suficiente de recarga/falha dos LG. Esquema em imagem não auditado.
+# Reconsulta capacitores (25/10/2026): leitura funcional de doubler.gif e do
+# texto motpic.htm, cadastrado em hunter-mot-doubler-schematic. Distinguidos
+# Cm (micro-ondas/dobrador), Cf (bypass cerâmico) e Ct (tanque). Não constitui
+# auditoria de segurança, esforços ou dimensionamento do esquema.
 hunter-mot-power-supply:
   type: Web
   author: "Hunter, Gregory R."
@@ -884,6 +1195,9 @@ burnett2001-rosenstiel-response:
 # streamers de 36 pol e eventos de 48 pol até o teto. Pendências: potência
 # ativa não informada; gap limitava ensaios a 20–30 s. Não adotar a montagem
 # sem limitação externa nem demais improvisações como procedimento seguro.
+# Reconsulta ballast/dobrador (25/10/2026): ausência de dobrador, ballast e
+# filtro RF expressamente declarada; gap superaquecia/formava arco de potência
+# e limitava ensaios a 20–30 s. Relato de funcionamento, não regime aprovado.
 hunter-mot-direct:
   type: Web
   author: "Hunter, Gregory R."
@@ -929,6 +1243,14 @@ hunter-vacuum-gap:
 # distinta da fonte MOTDOC; não fundir dados nem adotar o circuito como projeto.
 # MOD.2.3 (22/10/2026): texto reconsultado para falha de diodos e retrabalho
 # de filtro/limitação; relato de VA não convertido em potência ativa útil.
+# Reconsulta ballast/dobrador (25/10/2026): texto registra alteração dos
+# capacitores do dobrador para reduzir corrente, além de resistores RF e
+# histórico de falhas de diodos. Não é prova de ballast capacitivo universal;
+# não fundir os parâmetros das diferentes versões ou copiar as improvisações.
+# Reconsulta capacitores (25/10/2026): imagem nupulser.gif examinada para
+# distinguir MOT caps, C1 (bypass) e C2 (tanque). Texto relata cerca de 1700 VA
+# com associação de menor capacitância e 3200 VA ao retirar parte dela;
+# potência aparente, sem ensaio controlado ou qualificação de proteção.
 hunter-mark-iii:
   type: Web
   author: "Hunter, Gregory R."
@@ -939,6 +1261,14 @@ hunter-mark-iii:
 # Leitura: texto da página. Finalidade: excluir atribuição indevida ao MOT;
 # resultados do rotativo usam transformador de distribuição 11,5 kV.
 # Pendências: sem análise elétrica/mecânica do rotor; não reproduzir montagem.
+# Revisão MMC/RSG: texto reconsultado. Autor declara melhor resultado em
+# 10000 RPM (~667 apresentações/s para quatro oportunidades/volta), mas não
+# possui osciloscópio para caracterizar disparo/extinção. Não é otimização
+# medida do gap da versão twin-MOT nem prova de todos os eventos efetivos.
+# Motores (29/10/2026): texto reconsultado: esmerilhadeira chinesa de 450 W,
+# preço histórico de US$20, 10000 rpm; dimmer de lâmpada foi removido pelo autor.
+# Ruído intenso declarado. Não adotar rotor, fixação ou balanceamento improvisado
+# nem converter o preço histórico em cotação brasileira contemporânea.
 hunter-rotary-gap:
   type: Web
   author: "Hunter, Gregory R."
@@ -949,6 +1279,9 @@ hunter-rotary-gap:
 # Leitura dirigida do texto: apresentações, síncrono/assíncrono e energia
 # por disparo. Finalidade: distinguir temporização de desempenho garantido.
 # Pendências: teoria de construtor, não validação dos componentes brasileiros.
+# Revisão MMC/RSG: texto reconsultado para distinguir apresentações de disparos,
+# sincronismo/fase e exemplos de sobretensão. Não se adotam como universais
+# as fronteiras de BPS ou a garantia de extinção atribuída ao movimento.
 burnett-rotary:
   type: Web
   author: "Burnett, Richie"
@@ -974,6 +1307,11 @@ burnett-quenching:
 # Pendências: simulações do autor a 50 Hz, não reproduzidas; não transpor para
 # 60 Hz. Há aparente erro de sinal de escala: reduzir L e C à metade aumenta,
 # não reduz, a frequência natural. Não usar essa frase como base de cálculo.
+# Revisão MMC/RSG: texto, tabelas e regra Cp≈150*Cmatched/BPS reconsultados;
+# regra pertence aos exemplos NST/50 Hz, não a MOT universal. Arquivos SCH
+# efetivamente lidos nesta revisão estão descritos em burnett-simulations.
+# Métrica avg(-v*i) é potência da fonte, não exclusivamente energia retirada
+# de Cp. Não foram executadas as simulações nem digitalizadas todas as curvas.
 burnett-async:
   type: Web
   author: "Burnett, Richie"
@@ -995,6 +1333,9 @@ burnett-static:
 # Finalidade: temporização de rotativo síncrono; ganho estimado de 10–15%
 # abaixo de 1.500 W ao mudar espaçamento. Pendências: comparação demorada
 # entre rotores, não ensaio controlado NST/MOT; exemplo de rede de 50 Hz.
+# Revisão MMC/RSG: texto distingue o exemplo experimental de intervalos
+# 4,44/5,56 ms do arquivo unevn200.sch que contém pulsos em 1,5/5,5 ms
+# repetidos a cada 10 ms (intervalos 4/6 ms). Não fundir essas configurações.
 burnett-offset:
   type: Web
   author: "Burnett, Richie"
@@ -1077,6 +1418,9 @@ fritz-small-coil:
 # Pendências: não informa potência ativa, geometria completa, método de medir
 # o arco ou repetibilidade. Não adotar a ausência de ballast ou a qualificação
 # informal de montagem "à prova de falhas" como orientação de segurança.
+# Reconsulta ballast/dobrador (25/10/2026): texto original do autor confirmado,
+# dois MOTs/ARSG e ausência de ballast; sua sugestão de dimensionamento por
+# fração informal de carga não foi adotada como regra de projeto/segurança.
 bogard2016-twin-mot:
   type: Post
   author: "Bogard, Scott"
@@ -1092,6 +1436,9 @@ bogard2016-twin-mot:
 # Pendências: não fornece dimensões do gap nem validação térmica/mecânica;
 # dúvida do autor sobre um estático nessa configuração não é impossibilidade
 # universal. Não copiar ajustes ou tratar robustez declarada como homologação.
+# Reconsulta ballast/dobrador (25/10/2026): resposta do próprio Bogard
+# confirma ~4 kV CA direta, sem dobrador; não confundir com o projeto de
+# vários MOTs transcrito na cadeia de mensagens. Sem potência/repetibilidade.
 bogard2016-raw-ac:
   type: Post
   author: "Bogard, Scott"
@@ -1127,6 +1474,11 @@ mircemk2024-dual-mot:
 # materiais e bypass de proteção não adotadas. Não assumir 1 kW medido.
 # Publicação não confirmada: índice informa 2017, mas há comentários desde
 # 2009; nem essa data do índice nem a pasta das imagens define a publicação.
+# Revisão MMC/RSG: seções Primary Capacitor e Spark Gap reconsultadas. Calcula
+# 31,8 nF e aplica fator 1,9 para SRSG, realizando ~60 nF com seis unidades
+# de pulso de 10 nF em paralelo. MMC de ~13,4 nF mostrado não foi utilizado.
+# Motor 1500 rpm/quatro oportunidades por volta/100 por segundo a 50 Hz.
+# Regras empíricas não transplantadas aos MOTs; esquema não auditado nesta etapa.
 rmcybernetics-srsg-tesla-coil:
   type: Web
   author: { name: "RMCybernetics" }
@@ -1173,6 +1525,9 @@ smith2016-mot-resonant-charging:
 # a 1.570 W é outra montagem, cuja fonte não é identificada nesta mensagem.
 # Não atribuir esse segundo resultado a NST nem reproduzir núcleos energizados
 # ou ausência de limitação. Data é a do cabeçalho (02/05), não a pasta April.
+# Reconsulta ballast/dobrador (25/10/2026): texto original confirma quatro
+# MOTs e mesmo comprimento após ballast, com menor consumo relatado. Mensagem
+# não estabelece dobrador; não inferir sua ausência/presença pelo silêncio.
 freau2000-mot-ballast:
   type: Post
   author: "Freau, John"
@@ -1241,6 +1596,12 @@ lux1999-mot-series-insulation:
 # fonte inicial com condicionamento da posterior de quatro MOTs em CA direta.
 # Pendências: potência útil e regime térmico não validados; não adotar óleo de
 # motor, conectores de áudio em AT, materiais improvisados ou proteções do relato.
+# Reconsulta em 29/10/2026: leitura dirigida do diário de 29–31/07/2004.
+# Autor descreve ensaio inicial com tábua de corte, identificação UHMW-PE
+# apenas presumida, e preocupação com amolecimento/soltura dos eletrodos.
+# Em seguida descreve troca para disco de 7 mm chamado "bakelite" e suporte
+# em compensado. Não se confirmou reforço/grau do laminado nem se adotaram
+# os métodos de balanceamento improvisado como procedimento seguro.
 gao-tesla-coil2:
   type: Web
   author: "Gao, Guangyan"
@@ -1884,6 +2245,10 @@ espressif-rmt-stepper-v5-5-2:
 # código, fabricante DPC, 220 V/60 Hz e inscrição Al-Al 30Min. Pendências:
 # significado dos 900 W/11 A/2,55 kVA do texto, saída, serviço e isolação;
 # não adotar 30 min como duração permitida de operação da SGTC.
+# Reconsulta em 28/10/2026: campos 900W, 11A, 220V e Potência (2,55)KVA
+# continuam publicados sem definição de lado/condição. 220 V x 11 A = 2,42 kVA,
+# não 2,55 kVA na mesma condição monofásica. Ensaios individuais não resolvem
+# a semântica destes campos nem demonstram corrente/potência contínuas nominais.
 lg-ebj38621128-oficial:
   type: Web
   author: { name: "LG Electronics do Brasil" }
@@ -2149,6 +2514,10 @@ electrolux-mef41-service-index:
 # dos EBJ. Finalidade: dispersão deliberada e faixa doméstica 1,8–2,5 kV.
 # Pendências: vínculo aos códigos, condições de carga, corrente e CLASS 250.
 # Data do post 20/01/2021; imagens/edições posteriores não datadas integralmente.
+# Reconsulta capacitores (25/10/2026): seções Description/Principle of operation
+# lidas; fabricante descreve dispersão e H.V.C/H.V.D na alimentação pulsada do
+# magnetron. Não descreve capacitor como proteção universal do MOT, nem fornece
+# valor ou regime para a associação LG em SGTC. Imagens não auditadas nesta leitura.
 dpc-hvt-oficial:
   type: Web
   author: { name: "DPC Co., Ltd." }
@@ -3139,6 +3508,105 @@ weg-lacktherm-1303-b-boletim-13403171:
   language: pt-BR
   url: { value: "https://static.weg.net/medias/downloadcenter/hf8/h94/boletim-tecnico-13403171-resina-lacktherm-1303-b-pt.pdf", date: 2026-10-19 }
 
+# Origem: boletim oficial WEG, recuperado em 23/10/2026; revisão 02/02/2026.
+# Leitura das duas páginas por extração textual do PDF. Finalidade: conferir
+# a embalagem de 900 ml, código 13403176, sem extrapolar a ficha de 20 L.
+# Admite pincel e informa cura de 3–6 h a 25–30 °C; não informa número de
+# demãos, espessura de filme ou intervalo de repintura. Tempo de cura não
+# estabelece automaticamente o intervalo entre demãos. Pendências: orientação
+# WEG para repintura e compatibilidade com PVC/esmalte; não valida uso em Tesla.
+weg-lacktherm-1303-b-boletim-13403176:
+  type: Report
+  author: { name: "WEG" }
+  title: "Resina Lacktherm 1303 B: código 13403176"
+  date: 2026-02-02
+  language: pt-BR
+  url: { value: "https://static.weg.net/medias/downloadcenter/h91/h47/boletim-tecnico-13403176-resina-lacktherm-1303-b-pt.pdf", date: 2026-10-23 }
+
+# === Revestimento do secundário: pesquisa dirigida em 23/10/2026 ===
+
+# Origem: artigo original no SciELO; DOI/metadados conferidos no Crossref.
+# Leitura dirigida de §3.3 no HTML, não leitura crítica integral do artigo.
+# Finalidade: precedente de pelo menos três camadas finas, 12 h entre elas
+# e ao menos 24 h após a última, com bobina horizontal e protegida do sol.
+# O produto descrito é verniz marítimo comum, não Lacktherm 1303. Os tempos
+# não são instrução WEG nem ensaio controlado do efeito do número de demãos.
+# Não transpor automaticamente outras orientações elétricas/de segurança.
+arthury2022:
+  type: Article
+  author: ["Martins Arthury, Luiz Henrique", "Paganelli, Eduardo", "Gorges Neto, Leopoldo", "Dums, Egon Henrique"]
+  title: "Uma Bobina de Tesla de alta potência para o ensino de física"
+  date: 2022
+  language: pt-BR
+  serial-number: { doi: "10.1590/1806-9126-RBEF-2022-0059" }
+  parent:
+    type: Periodical
+    title: "Revista Brasileira de Ensino de Física"
+    volume: 44
+  url: { value: "https://www.scielo.br/j/rbef/a/dNxZvjH6X5t9KsRbjW5HN8M/?format=html&lang=pt", date: 2026-10-23 }
+# Identificador eletrônico conferido no Crossref: e20220059.
+
+# Origem: arquivo original TCML, mensagem lida integralmente em 23/10/2026.
+# Autoria preservada pelo identificador assinado; cabeçalho do arquivo é da
+# lista moderada. Cabeçalho datado 17/04; mensagem interna datada 18/04/1997.
+# Finalidade: relata cinco demãos finas de Dolph's AC-43 sobre o enrolamento,
+# com 24 h entre aplicações (camadas anteriores no tubo são etapa distinta).
+# Evidência anedótica, não ensaio comparativo ou recomendação WEG. Não adotar
+# alegações absolutas de imunidade à umidade/robustez. Pendências: compatibilidade
+# e repintura do 1303, que não é formulação equivalente comprovada ao AC-43.
+dr-resonance1997-secondary-questions:
+  type: Web
+  author: { name: "DR.RESONANCE" }
+  title: "Re: secondary questions"
+  date: 1997-04-17
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/1997/april/msg00384.html", date: 2026-10-23 }
+
+# Origem: página técnica SynFlex, consulta em 23/10/2026; seções de descrição,
+# processamento e cura lidas. Finalidade: confirmar que Synthite AC-43 é verniz
+# eletroisolante de poliéster modificado e secagem ao ar, aplicável por pincel.
+# Sustenta analogia de família com o 1303, não identidade de resina, solvente,
+# viscosidade, classe térmica ou repintura. Não transferir espessuras/tempos.
+# Data de publicação não verificada; copyright não usado como publicação.
+synflex-synthite-ac43:
+  type: Web
+  author: { name: "Synflex Elektro GmbH" }
+  title: "Synthite AC-43 Air drying varnish"
+  language: en
+  url: { value: "https://www.synflex.com/en/product-range/insulate/synchem-resins-and-varnishes/detail/synthiter-ac-43-air-drying-varnish-85/", date: 2026-10-23 }
+
+# Origem: arquivo TCML, mensagem lida integralmente em 23/10/2026.
+# Finalidade: relato de uma demão diária por aproximadamente uma semana;
+# outra aplicação, espessa e em frio <60 °F (~15,6 °C), apresentou bolhas e
+# retenção de material líquido sob a superfície. O título identifica AC-43,
+# mas o corpo usa também AC-3: preservar a imprecisão, não corrigir por suposição.
+# Relato anedótico, sem ensaio controlado; não valida cronograma para 1303.
+# Não adotar sugestão de aquecimento nem mistura/sobreposição de produtos.
+mastroianni2010-sealing-coils-ac43:
+  type: Web
+  author: "Mastroianni, Joe"
+  title: "Re: [TCML] sealing coils/Dolph's AC-43"
+  date: 2010-12-03
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2010/Dec/msg00026.html", date: 2026-10-23 }
+
+# Origem: arquivo TCML, mensagem lida integralmente em 23/10/2026.
+# Autoria preservada como identificador do cabeçalho, assinado Bart.
+# Finalidade: número de demãos depende do revestimento; superfície lisa é
+# preferência do autor, não critério normativo de isolamento. Alerta para
+# risco de lixar o esmalte; não adotar lixamento do enrolamento por analogia.
+# Sem ensaio comparativo, identificação de produto ou espessura certificada.
+bartb2009-varnishing-secondary:
+  type: Web
+  author: { name: "bartb" }
+  title: "Re: [TCML] Varnishing Secondary"
+  date: 2009-04-08
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://pupman.com/listarchives/2009/Apr/msg00085.html", date: 2026-10-23 }
+
 # === Toroide com duto de 100 mm: investigação em 19/10/2026 ===
 # Relatório: docs/investigacao-toroide-2026-10-19.md. As obras já cadastradas
 # de Lau, Denicolai, Craven, Wasatonic, De Queiroz e Silva Júnior/Soares foram
@@ -3307,6 +3775,10 @@ deepfriedneon-primary:
 # Finalidade: exemplos e critérios físicos, não levantamento estatístico da
 # comunidade. Imagens não auditadas; publicação não verificada. Pendências:
 # dimensionamento elétrico/mecânico próprio; não adotar limites ou ensaios do relato.
+# Reconsulta ballast/dobrador (25/10/2026): texto da seção Ballast consultado;
+# reator externo no lado BT de transformador de potência, com função de limitar
+# corrente e controlar recarga. Não é ficha de ballast para o par LG;
+# esquemas/fotos em imagem e alegações comparativas de eficiência não auditados.
 burnett-tesla-components-continued:
   type: Web
   author: "Burnett, Richie"
@@ -3322,6 +3794,10 @@ burnett-tesla-components-continued:
 # MOD.2.3 (22/10/2026): texto reconsultado para separar multiplicação de
 # tensão, barramento e carga ressonante; não adotar operação sem ballast
 # externo nem a isolação dos reatores descrita pelo construtor.
+# Reconsulta ballast/dobrador (25/10/2026): ausência de ballast na entrada
+# expressamente declarada, mas há reator/diodo no carregador CC. Multiplicador
+# e elevação ressonante são estágios diferentes. Relato de um MOT, não dois LG;
+# não se adotam ausência de limitação adicional ou isolação dos reatores.
 conner-tesla-two-charging:
   type: Web
   author: "Conner, Steve"
@@ -3684,6 +4160,10 @@ lux2001-wheeler:
 # auditados e simulações não reproduzidas. Publicação não estabelecida.
 # Pendências: circuito próprio, modelo dos LG, correntes e falhas; não adotar
 # ensaios de ligação direta ou a classificação idealizada de curto como seguro.
+# Reconsulta ballast/dobrador (25/10/2026): seções de limitação em curto,
+# recarga e ballast resistivo/indutivo. Finalidade: explicar recarga excessiva,
+# reignição/arco de potência e perdas, sem afirmar falha imediata universal
+# pela ausência de reator externo. Nenhum ensaio energizado foi prescrito.
 burnett-ballasting:
   type: Web
   author: "Burnett, Richie"
@@ -3843,3 +4323,1227 @@ megalojista-frances-m6x50-parcial:
   title: "Parafuso Francês Sem Porca M6 1,00 MA x 50 DIN 603 Aço Carbono Classe 8.8 Bicromatizado"
   language: pt-BR
   url: { value: "https://www.megalojista.com.br/parafuso-franc-s-sem-porca-m6-1-00-ma-x-50-din-603-aco-carbono-classe-8-8-bicromatizado.html", date: 2026-10-23 }
+
+# === Caracterização dos MOTs e ganho de dobrador: consulta em 25/10/2026 ===
+# Origem: busca dirigida sobre desempenho com dois MOTs. Síntese crítica em
+# docs/caracterizacao-mots-e-ganho-dobrador-2026-10-25.md. Mensagens da TCML
+# são relatos/discussões, não projetos homologados ou ensaios independentes.
+# Autoria é a do autor indicado no corpo/cabeçalho, não a do moderador que
+# encaminhou a mensagem. Datas são as do cabeçalho, separadas do acesso.
+
+# Texto da mensagem do próprio Hunter lido. Finalidade: experiência favorável
+# ao retorno ao dobrador após dois MOTs sem ballast, com argumento de menor
+# corrente no gap e pausas da fonte pulsada. Não quantifica ganho controlado
+# de arco/eficiência; valores típicos e conselhos não são especificações dos LG.
+hunter2000-mot-coil-performance:
+  type: Post
+  author: "Hunter, Gregory R."
+  title: "Re: MOT coil performance"
+  date: 2000-08-18
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/recover/2000/August/msg00786.html", date: 2026-10-25 }
+
+# Texto próprio lido. Finalidade: dois MOTs/dois dobradores, saída pulsada e
+# até 5 pés relatados; também esforço elevado em capacitores/gap. Sem método
+# de potência ativa ou comparação isolada com CA; não calcular W a partir de VA.
+hunter2001-ganging-mot-doublers:
+  type: Post
+  author: "Hunter, Gregory R."
+  title: "Re: Ganging MOT's w/ Voltage doubler(s)"
+  date: 2001-04-13
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2001/April/msg00709.html", date: 2026-10-25 }
+
+# Texto próprio lido. Finalidade: argumento dos intervalos de alimentação no
+# dobrador de meia onda para facilitar extinção; reconhece excesso de corrente
+# e repetição livre no exemplo. Não demonstra eliminação de arco sustentado,
+# nem rendimento, limites de BPS ou adequação de gap para o par LG.
+hunter2001-triggered-gap-mot:
+  type: Post
+  author: "Hunter, Gregory R."
+  title: "Re: triggered gap for MOT?"
+  date: 2001-10-11
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2001/October/msg00460.html", date: 2026-10-25 }
+
+# Texto próprio lido. Finalidade: falhas repetidas de diodos no par com
+# dobrador em maior carga e falha após mudar retificação; evolução para quatro
+# MOTs não isola ganho do dobrador. Não adotar isolação/materiais, tentativas
+# sem limitação ou contas simplificadas de VA/perdas como projeto/ensaio seguro.
+hunter2002-mot-new-stack:
+  type: Post
+  author: "Hunter, Gregory R."
+  title: "Greg's MOT New Stack (long post--sorry!)"
+  date: 2002-09-09
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://pupman.com/listarchives/2002/September/msg00567.html", date: 2026-10-25 }
+
+# Texto próprio lido. Finalidade: ressalva posterior do autor de que seus
+# resultados com dois MOTs/dobradores não são típicos; falhas de diodos/caps e
+# desempenho insatisfatório relatados por outros. Não é levantamento estatístico.
+# Não adotar instruções de ensaio energizado, associação ou inferência de tensão
+# do MOT pela tensão nominal do capacitor de forno. Não recomenda novos MOTs.
+hunter2004-mot-supply-caveats:
+  type: Post
+  author: "Hunter, Gregory R."
+  title: "Re: MOT supply"
+  date: 2004-12-18
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2004/Dec/msg00459.html", date: 2026-10-25 }
+
+# Mensagem original lida, separada da citação em Bogard. Finalidade: caso com
+# dois MOTs/dobradores, ARSG, secundário de 4 pol/1100 espiras e 36 pol máximos
+# relatados. Sem potência ativa/método/repetibilidade. Não é a mesma bobina de
+# Bogard; comparação entre autores não mede ganho causal do dobrador.
+dreyer2011-mot-coil-improvements:
+  type: Post
+  author: "Dreyer, Etienne"
+  title: "[TCML] RE: Improvements for MOT coil"
+  date: 2011-09-01
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2011/Sep/msg00007.html", date: 2026-10-25 }
+
+# Texto próprio lido. Finalidade: contraponto com par em CA direta; autor
+# suspeita de regulação/perdas do dobrador de Dreyer, mas declara nunca ter
+# usado dobrador. Hipótese não confirmada; arcos de montagens diferentes não
+# demonstram superioridade. Não adotar BPS, testes, controlador ou ajustes.
+bogard2011-mot-coil-improvements:
+  type: Post
+  author: "Bogard, Scott"
+  title: "Re: [TCML] RE: Improvements for MOT coil"
+  date: 2011-09-01
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2011/Sep/msg00010.html", date: 2026-10-25 }
+
+# Texto próprio e citação de Denicolai lidos. Original recuperado após aparecer
+# citado em johnson2000-mot-current-limiting. Finalidade: capacitores do dobrador
+# podem exercer limitação capacitiva na topologia discutida. Não equivale a
+# todo dobrador dispensar ballast, nem qualifica LG. Não importar a conta de
+# reatância como limite de corrente real sem ressonância/saturação/falhas.
+hickman2000-mot-charging-mysteries:
+  type: Post
+  author: "Hickman, Bert"
+  title: "Re: MOT charging mysteries (was: Re: The RAT coil)"
+  date: 2000-12-04
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2000/December/msg00161.html", date: 2026-10-25 }
+
+# Texto próprio e citações lidos como contexto da discussão; não fundamenta
+# potência/regime ou segurança dos MOTs. Afirmações de sobrecarga, troca de
+# disjuntor e conversão entre VA/W não adotadas. A explicação de Hickman citada
+# aqui foi recuperada na mensagem original e cadastrada separadamente.
+johnson2000-mot-current-limiting:
+  type: Post
+  author: "Johnson, Jason"
+  title: "Re: MOT current limiting (fwd)"
+  date: 2000-12-05
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2000/December/msg00195.html", date: 2026-10-25 }
+
+# Texto de Komen e mensagens citadas lidos. Finalidade: distinguir redistribuição
+# temporal da energia de aumento de potência; autor não sabe qual opção é mais
+# eficiente. Imagem de um pulso maior por ciclo não descreve todos os disparos
+# reais; não generalizar a eliminação do power arc citada de Hunter.
+komen2002-mot-supply:
+  type: Post
+  author: "Komen, Pete"
+  title: "RE: MOT supply"
+  date: 2002-01-05
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2002/January/msg00177.html", date: 2026-10-25 }
+
+# Texto próprio lido. Finalidade: variabilidade de MOTs e comparação de carga
+# CC/comutação; a fonte dessa versão tem triplicadores, não só dobrador.
+# Não é comparação CA versus dobrador. Dados declarados sem auditoria; divisão
+# de W CC por VA CA sem FP não é rendimento. Não adotar receita de reator,
+# limites de BPS, rotor ou alegação de que qualquer MOT serve.
+young2001-dc-coil-breakthrough:
+  type: Post
+  author: "Young, Steve"
+  title: "DC Coil breakthrough! (CORRECTED)"
+  date: 2001-09-29
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2001/September/msg00867.html", date: 2026-10-25 }
+
+# Texto próprio lido. Finalidade: queda do barramento do par condicionado de
+# ~12 kV em vazio para 8–9 kV sob carga e função do reator posterior. Comparação
+# com outros circuitos CC não isola ganho do dobrador. Não transferir valores,
+# limiar de BPS, suportabilidade de reator ou ligações ao projeto LG.
+young2001-mot-charging-reactor:
+  type: Post
+  author: "Young, Steve"
+  title: "Re: Another MOT powered TC Circuit"
+  date: 2001-10-14
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://pupman.com/listarchives/2001/October/msg00555.html", date: 2026-10-25 }
+
+# Texto próprio lido. Finalidade: mesma fonte twin-MOT/dobrador com diferentes
+# comutações/carga ressonante; aumento posterior não é ganho isolado do dobrador.
+# Eficiências de 65/81% calculadas com VA de entrada não foram aceitas como
+# rendimento sem FP. Não adotar esquema, eletrodos/rotor ou valores de AT.
+young2002-dc-hbridge-results:
+  type: Post
+  author: "Young, Steve"
+  title: "DC H-Bridge Results"
+  date: 2002-03-04
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://pupman.com/listarchives/2002/March/msg00169.html", date: 2026-10-25 }
+
+# Origem: busca de modelos de fonte MOT; texto de MOT2 lido, sem auditoria das
+# imagens/esquemas/gráficos. Título conforme índice de busca; autoria/data não
+# estabelecidas no trecho recuperado. Finalidade: CA direta e variantes de
+# dobrador com cargas resistivas; não demonstra ganho medido em SGTC nem prova
+# isolação genérica enrolamento/núcleo. Pendência: conferir autoria e modelos.
+deanostoybox-mot-configurations:
+  type: Web
+  title: "MOT2"
+  language: en
+  url: { value: "https://deanostoybox.com/mot2.htm", date: 2026-10-25 }
+
+# Origem: busca de experiência com dois MOTs/dobrador, site de Hunter.
+# Texto das perguntas/respostas lido; publicação não estabelecida. Finalidade:
+# capacitor do condicionador e limitação integrada; ajuste adicional não é
+# equivalente à função total de limitação. Não adotar instrução de copiar sem
+# conhecimento, variac como ballast genérico, isolação, óleo ou ligação de AT.
+# Quantidades/custos/correntes do relato não são especificações dos LG.
+hunter-mot-psu-faq:
+  type: Web
+  author: "Hunter, Gregory R."
+  title: "MOT PSU FAQ"
+  language: en
+  url: { value: "https://hotstreamer.deanostoybox.com/greg/faq.htm", date: 2026-10-25 }
+
+# Origem: busca de base universitária para caracterização do equivalente de
+# transformadores. Leitura dirigida: Objectives, Equivalent Circuit, Open
+# Circuit Test, Short Circuit Test e finalidade da excitação. Equações em
+# imagem não transcritas/auditadas. Data de publicação não estabelecida.
+# Finalidade: R/X série, magnetização e regulação; usa transformadores didáticos
+# conhecidos, não MOTs. Não importar tensões/correntes, ligações ou considerar
+# ensaio de curto autorização para curto de MOT na rede. Não qualifica isolação
+# ou regime nominal dos LG; plano de ensaio exige laboratório/instrumentação.
+njit-ece494-transformer-tests:
+  type: Web
+  author: { name: "New Jersey Institute of Technology" }
+  title: "ECE 494: Lab 3: Power Transformer Open and Short Circuit Tests"
+  language: en
+  url: { value: "https://ecelabs.njit.edu/ece494/lab3.php", date: 2026-10-25 }
+
+# Origem: link de esquema da fonte de Hunter; consulta dirigida em 25/10/2026.
+# Leitura: texto integral da página e imagem doubler.gif, somente identificação
+# funcional, sem auditoria elétrica/de segurança. Título descritivo a partir do
+# texto inicial; publicação da página não estabelecida. A imagem traz assinatura
+# de Hunter e data de 15/01/2002, não atribuída à página como um todo.
+# Finalidade: Cm no dobrador; Cf e R descritos como filtro RF; Ct no tanque;
+# saída pulsada sem alisamento. Relato não demonstra atenuação ou proteção
+# suficiente para os LG. Não importar valores, ligações ou práticas construtivas.
+hunter-mot-doubler-schematic:
+  type: Web
+  author: "Hunter, Gregory R."
+  title: "Dual MOT power supply with voltage doublers: schematic and theory of operation"
+  language: en
+  url: { value: "https://hotstreamer.deanostoybox.com/greg/motpic.htm", date: 2026-10-25 }
+
+# === Capacitores de micro-ondas, estabilização e ressonância: 25/10/2026 ===
+# Busca dirigida solicitada pelo pesquisador. Síntese e limites em
+# docs/capacitores-mot-referencias-ampliadas-2026-10-25.md.
+
+# Origem: editora EDP Sciences; metadados e resumo bilíngue lidos na página.
+# PDF da editora bloqueado; HAL jpa-00249266 identificado, mas devolveu desafio
+# antirrobô. Não se afirma leitura integral. Finalidade: base acadêmica para
+# conjunto transformador com shunts + capacitor/diodo + magnetron e modelo π
+# não linear. Pendência: texto integral; não transferir estabilização da carga
+# magnetron para proteção dos LG/SGTC nem tratar como prova contra falhas.
+chraygane1994-transformateur-shunts:
+  type: Article
+  author: ["Chraygane, Mohamed", "Teissier, Maurice", "Jammal, Ahmad", "Masson, Jean-Pierre"]
+  title: "Modélisation d'un transformateur à shunts magnétiques utilisé dans l'alimentation H.T. d'un générateur micro-ondes à magnétron"
+  date: 1994-11
+  language: fr
+  page-range: 2329-2338
+  serial-number: { doi: "10.1051/jp3:1994280" }
+  parent: { type: Periodical, title: "Journal de Physique III", volume: 4, issue: 11 }
+  url: { value: "https://jp3.journaldephysique.org/articles/jp3/abs/1994/11/jp3v4p2329/jp3v4p2329.html", date: 2026-10-25 }
+
+# Origem: busca acadêmica e metadados Crossref, confirmados no PDF da revista.
+# Leitura dirigida: §§1–2.3 e início de §3, pp. 35–37; não leitura integral.
+# Finalidade: modelo π não linear do conjunto a 50 Hz, com comparação de formas
+# de onda simuladas/experimentais. Circuito de magnetron, não ensaio SGTC/LG.
+# Data apenas anual: Crossref aponta junho, mas PDF registra aceite em dezembro.
+# Autores extraídos do PDF: Crossref inclui afiliações indevidamente como autores.
+# §3 rotula potência média/instantânea em VA; não adotar os números como potência
+# aparente, ativa ou rendimento sem revisão das grandezas e do método.
+belhaiba2013-magnetron-power-supply:
+  type: Article
+  author: ["Belhaiba, A.", "Bouzit, A.", "Elghazal, N.", "Ferfra, M.", "Bousseta, M.", "Chraygane, M.", "Bahani, B."]
+  title: "Comparative Studies of Electrical Functioning of Magnetron Power Supply for One Magnetron"
+  date: 2013
+  language: en
+  page-range: 35-40
+  serial-number: { doi: "10.25103/jestr.063.07" }
+  parent: { type: Periodical, title: "Journal of Engineering Science and Technology Review", volume: 6, issue: 3 }
+  url: { value: "https://www.jestr.org/downloads/Volume6Issue3/fulltext7632013.pdf", date: 2026-10-25 }
+
+# Origem: artigo recuperado no portal da Academia Polonesa de Ciências.
+# Leitura dirigida: resumo e §§1–3, pp. 157–159. Finalidade: incluir saturação
+# e circuito externo no modelo; ressalva de que a validação utiliza medições
+# monofásicas e a proposta é trifásica. Não registrar protótipo trifásico/LG
+# validado; modelo despreza perdas no ferro e dispersão no ar. Mesma linha de
+# pesquisa de Chraygane/Belhaiba, não corroboração experimental independente.
+chraygane2015-three-phase-shunts:
+  type: Article
+  author: ["Chraygane, M.", "El Ghazal, N.", "Fadel, M.", "Bahani, B.", "Belhaiba, A.", "Ferfra, M.", "Bassoui, M."]
+  title: "Improved modeling of new three-phase high voltage transformer with magnetic shunts"
+  date: 2015
+  language: en
+  page-range: 157-172
+  serial-number: { doi: "10.1515/aee-2015-0014" }
+  parent: { type: Periodical, title: "Archives of Electrical Engineering", volume: 64, issue: 1 }
+  url: { value: "https://journals.pan.pl/Content/85061/PDF/13_paper.pdf?handler=pdf", date: 2026-10-25 }
+
+# Origem: registro/resumo de theses.fr indexado na busca; página direta retornou
+# apenas a interface do portal. Não se obteve a tese. Finalidade: localizar a
+# origem da modelagem de shunts e regulação do magnetron. Autor e ano conforme
+# registro indexado; não atribuir janeiro como data de defesa. Pendência: ficha
+# institucional completa e texto integral; não usar como evidência adicional
+# independente dos artigos derivados da mesma linha de pesquisa.
+chraygane1993-these-shunts:
+  type: Thesis
+  author: "Chraygane, Mohammed"
+  title: "Modélisation et optimisation du transformateur à shunts d'une alimentation haute tension à magnétron pour générateurs micro-ondes modulaires 800 w - 2450 Mhz destinés aux applications industrielles"
+  date: 1993
+  language: fr
+  url: { value: "https://theses.fr/1993LYO10189", date: 2026-10-25 }
+
+# Origem: busca acadêmica e metadados DOI; resumo indexado lido, não artigo.
+# Finalidade: contraste com fonte inversora de alta frequência que integra
+# reator ressonante no transformador. Não é MOT convencional a 50/60 Hz;
+# não importar capacitâncias, frequência, redução de peso ou controle aos LG.
+# Pendência: leitura integral do original em japonês antes de uso analítico.
+tokunaga1991-microwave-resonant-reactor:
+  type: Article
+  author: ["Tokunaga, N.", "Isiyama, K.", "Amano, H."]
+  title: "Power Supply for Microwave Oven Using Transformer Including Resonant-Reactor"
+  date: 1991
+  language: ja
+  page-range: 633-638
+  serial-number: { doi: "10.1541/ieejias.111.633" }
+  parent: { type: Periodical, title: "IEEJ Transactions on Industry Applications", volume: 111, issue: 8 }
+  url: { value: "https://doi.org/10.1541/ieejias.111.633", date: 2026-10-25 }
+
+# Origem: PDF hospedado pela Infineon, com assinatura C. Bocchiola e vínculo
+# International Rectifier. Leitura dirigida: resumo, Inverterized Magnetron
+# Power Supply e início de Converter Parametric Analysis, pp. 1–3 do PDF.
+# Finalidade: separar capacitor ressonante primário dos capacitores do dobrador
+# de um inversor; assimetria e influência da dispersão. Não é arquitetura
+# selecionada para os MOTs de rede. Data/evento não estabelecidos; equações
+# em imagem, valores e procedimentos não auditados ou transferidos ao projeto.
+bocchiola-mw-oven-inverter:
+  type: Report
+  author: "Bocchiola, C."
+  title: "Parametric Design Guidelines for MW Oven Inverter"
+  organization: "International Rectifier Corporation"
+  language: en
+  url: { value: "https://www.infineon.com/assets/row/public/documents/24/54/infineon-parametric-design-guidelines-for-microwave-oven-inverter-article-en.pdf", date: 2026-10-25 }
+
+# Origem: catálogo oficial IEC, descrição e metadados lidos; não leitura do
+# texto pago nem compra. Finalidade: escopo de capacitores de forno e tensão
+# CA com CC superposta. Edição/data da IEC confirmadas no catálogo. As cláusulas
+# utilizadas na síntese foram consultadas na adoção BIS abaixo, não nesta ficha.
+# Não afirmar aplicabilidade a capacitores auto-regenerativos ou ao tanque RF.
+iec61270-1-1996:
+  type: Report
+  author: { name: "International Electrotechnical Commission" }
+  title: "IEC 61270-1:1996: Capacitors for microwave ovens: Part 1: General"
+  date: 1996-08-23
+  edition: 1
+  language: en
+  url: { value: "https://webstore.iec.ch/en/publication/5080", date: 2026-10-25 }
+
+# Origem: adoção indiana da IEC, PDF no arquivo Public.Resource.Org.
+# Leitura dirigida: prefácio nacional e §§1, 2.1/2.3/2.7/2.9, 4.1 e 4.6–4.8
+# (pp. 1–4 e 6–7 internas). §4.1 conferida também na imagem, p. 4 interna.
+# Finalidade: componente de estabilização do magnetron; regime 50/60 Hz;
+# possibilidade de falha em curto; proteção do aparelho e descarga condicional.
+# Texto declara adoção idêntica à IEC 61270-1:1996; não são duas evidências
+# independentes. Não importar tempos/limites como projeto de proteção da SGTC.
+# OCR corrompe expressões de CC superposta; não transcrever fatores do OCR.
+bis15406-1-2003:
+  type: Report
+  author: { name: "Bureau of Indian Standards" }
+  title: "IS 15406 (Part 1):2003: Capacitors for Microwave Ovens: Part 1: General"
+  date: 2003-10
+  language: en
+  url: { value: "https://law.resource.org/pub/in/bis/S05/is.15406.1.2003.pdf", date: 2026-10-25 }
+
+# Origem: fabricante; PDF de uma página recuperado e texto integral lido.
+# Finalidade: serviço 50/60 Hz, fator de dissipação especificado a 60 Hz e
+# distinção entre tensão de ensaio breve e operação nominal. Não qualifica RF,
+# ballast da SGTC, capacitores usados de outra marca ou exemplares disponíveis.
+# Data editorial não informada; não converter tensão de teste em tensão útil.
+capacitor-industries-ch85:
+  type: Report
+  author: { name: "Motor Capacitors, Inc., Division of Capacitor Industries" }
+  title: "CH85 High Voltage Microwave Capacitors"
+  language: en
+  url: { value: "https://www.capacitorindustries.com/ch85_microwave_capacitor_datasheet/", date: 2026-10-25 }
+
+# Origem: página oficial CDE Microwave Oven Capacitors, que vincula este PDF.
+# Leitura dirigida: p. 3, aplicação e especificações; não auditoria do catálogo.
+# Finalidade: capacitor destinado ao dobrador e identificação de resistor interno
+# pelo código, não aptidão de qualquer capacitor de forno para RF. Data omitida.
+# OCR da tabela troca unidades por CDE; não reproduzir tabela sem imagem.
+# Página comercial e catálogo expressam a mesma documentação, não duas provas.
+cde-microwave-capacitors:
+  type: Report
+  author: { name: "Cornell Dubilier" }
+  title: "Microwave Capacitors: Film Capacitors for Microwave Applications"
+  language: en
+  url: { value: "https://www.cde.com/resources/catalogs/CDE-Micro.pdf", date: 2026-10-25 }
+
+# Origem: guia oficial vinculado à página CDE de capacitores de micro-ondas.
+# Leitura dirigida: Definitions, Safety Considerations e Power Supply, pp. 2–3.
+# Finalidade: corrente RMS com harmônicos, absorção dielétrica e autoressonância.
+# Trata famílias de capacitores CA metalizados com dispositivos próprios; não
+# transferir correntes, falha em aberto, vida ou pressão-interruptor a todo CH85.
+# Data editorial não estabelecida; não equivale ao datasheet do capacitor escolhido.
+cde-ac-capacitor-application-guide:
+  type: Report
+  author: { name: "Cornell Dubilier" }
+  title: "AC Capacitor Application Guide"
+  language: en
+  url: { value: "https://www.cde.com/resources/technical-papers/ACappGUIDE.pdf", date: 2026-10-25 }
+
+# Origem: resultado indexado do fabricante; páginas /microwave-capacitor/ e
+# /microwave-capacitor-series-mwoc/ devolveram 403. Somente trecho indexado lido.
+# Finalidade: pista de família auto-regenerativa com desconexão por sobrepressão,
+# contrastando com escopo não auto-regenerativo da IEC de 1996. Sem validar
+# conformidade anunciada ou importar tempo de descarga. Pendência: datasheet
+# original e esclarecimento do fabricante. Não usar como prova de proteção.
+amber-mwoc-capacitor:
+  type: Web
+  author: { name: "AMBER Capacitors" }
+  title: "Microwave Capacitor (Series: MWOC)"
+  language: en
+  url: { value: "https://ambercaps.com/microwave-capacitor-series-mwoc/", date: 2026-10-25 }
+
+# Origem: arquivo TCML, texto integral da mensagem lido. Assinatura preservada
+# sem expandir sobrenome não confirmado. Finalidade: contraponto empírico de
+# aumento da corrente com carga capacitiva e hipótese de compensação de X_L.
+# Relato sem parâmetros/medição controlada, com ballast indutivo adicional;
+# não prova causalidade isolada, valor adequado ou procedimento seguro.
+tedl2003-capacitors-mot-ballasting:
+  type: Post
+  author: { name: "Ted L in NZ" }
+  title: "Re: Capacitors for MOT ballasting . . ."
+  date: 2003-04-01
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2003/April/msg00019.html", date: 2026-10-25 }
+
+# Origem: arquivo TCML, mensagem integral lida; autor no campo Original poster.
+# Finalidade: relato favorável à limitação secundária por capacitores de forno,
+# em contraste com ballast primário no arranjo do autor. Sem comparação em
+# potência constante, protocolo, térmica ou prova de proteção; quatro MOTs,
+# não par LG. Não adotar associações, modificações ou ensaios propostos.
+bohr2003-mots-mmc:
+  type: Post
+  author: "Bohr, Christoph"
+  title: "Re: MOTs/MMC"
+  date: 2003-04-23
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2003/April/msg00696.html", date: 2026-10-25 }
+
+# Origem: Loneoceans; texto da página lido, esquemas/fotos não auditados.
+# Finalidade: contraponto à proteção universal; autor associa capacitância em
+# série à ressonância, maior corrente/tensão e aquecimento rápido do MOT.
+# Demonstração de arcos, não Tesla ou ensaio controlado. Não adotar valores,
+# variac como ballast, método por arcos, ligações ou alegações gerais de potência.
+gao2013-resonant-mot:
+  type: Web
+  author: "Gao, Guangyan"
+  title: "Single Resonant MOT: Huge Arcs from a Single Resonant Microwave Oven Transformer"
+  date: 2013-11-29
+  language: en
+  url: { value: "https://www.loneoceans.com/labs/resonantmot/", date: 2026-10-25 }
+
+# Origem: arquivo TCML, mensagem original integral lida, não apenas sua citação
+# na resposta de Steve White. Finalidade: distinguir dobrador de rede e tanque
+# RF. Perdas elevadas a 100 kHz são afirmação do autor sem curva por modelo;
+# não universalizar material dielétrico ou resistor interno. Nome normalizado
+# conforme entradas Lux existentes; remetente se apresenta como jimlux.
+lux2019-microwave-caps-frequency:
+  type: Post
+  author: "Lux, Jim"
+  title: "Re: [TCML] microwave oven caps"
+  date: 2019-07-15
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2019/Jul/msg00002.php", date: 2026-10-25 }
+
+# Origem: mesma discussão, segunda mensagem original integral lida. Finalidade:
+# dobrador de meia onda e falha de diodos com descarga abrupta por corrente de
+# pico. Relato informal sem formas de onda ou qualificação de componentes;
+# não constitui recomendação de multiplicador ou ensaio por faíscas.
+lux2019-microwave-caps-diode-surges:
+  type: Post
+  author: "Lux, Jim"
+  title: "Re: [TCML] microwave oven caps"
+  date: 2019-07-15
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2019/Jul/msg00004.php", date: 2026-10-25 }
+
+# === Marcações térmicas dos MOTs: consulta em 26/10/2026 ===
+# Origem: catálogo oficial IEC e prévia pública da norma no distribuidor iTeh.
+# Leitura dirigida: §3.11, §§4–4.4, §5 e Tabela 1 da prévia; não leitura
+# integral da norma. Finalidade: classe térmica 250 e distinção entre material,
+# sistema isolante e condições de operação do equipamento. Não comprova que
+# a marcação DPC CLASS 250 siga esta norma, nem autoriza carcaça a 250 °C,
+# operação contínua do MOT ou regime SGTC. Pendência: confirmação LG/DPC.
+# Prévia: https://cdn.standards.iteh.ai/samples/15118/43856e92340a47dbb8ee823ac6b0a73c/IEC-60085-2007.pdf
+iec60085-2007:
+  type: Report
+  author: { name: "International Electrotechnical Commission" }
+  title: "IEC 60085:2007: Electrical insulation: Thermal evaluation and designation"
+  date: 2007-11-07
+  edition: 4
+  language: en
+  url: { value: "https://webstore.iec.ch/en/publication/666", date: 2026-10-26 }
+
+# Origem: artigo técnico do fabricante de alternadores STAMFORD | AvK.
+# Leitura do texto da página; tabelas/gráficos em imagem não auditados.
+# Finalidade: explicação complementar de classe térmica versus elevação de
+# temperatura. Não transferir vida, regra dos 10 °C ou critérios de alternador
+# aos MOTs LG/DPC; não esclarece CLASS 250/30Min do modelo adquirido.
+stamford-avk2021-insulation-classes:
+  type: Web
+  author: { name: "STAMFORD | AvK" }
+  title: "Generating Insights: Insulation Classes and Life Expectancy"
+  date: 2021-09-02
+  language: en
+  url: { value: "https://www.stamford-avk.com/news/generating-insights-insulation-classes-and-life-expectancy", date: 2026-10-26 }
+
+# Origem: busca YouTube solicitada pelo pesquisador em 26/10/2026.
+# Nível de consulta: título/canal conferidos pelo oEmbed; vídeo e transcrição
+# não assistidos/lidos. Finalidade: candidato a apoio visual para triagem
+# desenergizada com multímetro, não protocolo validado nem ficha dos LG.
+# Pendências: revisão integral do conteúdo e data exata de publicação;
+# não adotar valores de outro MOT, testes energizados ou métodos de descarga
+# sem avaliação. Continuidade não comprova isolação ou ausência de curto entre espiras.
+rocha-trafo-microondas-frio-multimetro:
+  type: Video
+  author: { name: "Jose Rocha painel solar" }
+  title: "(10) Como Testar o Grande Trafo de microondas a Frio Com Multímetro"
+  language: pt-BR
+  url: { value: "https://www.youtube.com/watch?v=78PzzoEgBXk", date: 2026-10-26 }
+
+# Origem: mesma busca dirigida; título e canal conferidos pelo oEmbed.
+# Nível: metadados apenas, sem assistir ao vídeo ou consultar transcrição.
+# Finalidade: alternativa de material visual sobre teste de MOT; não usado
+# como comprovação de método seguro ou parâmetros dos exemplares adquiridos.
+# Pendências: revisão integral, condições de teste e data de publicação.
+tempermaq-teste-transformador-microondas:
+  type: Video
+  author: { name: "Tempermaq" }
+  title: "COMO TESTAR TRANSFORMADOR DE MICRO-ONDAS"
+  language: pt-BR
+  url: { value: "https://www.youtube.com/watch?v=UHMwCUg37uU", date: 2026-10-26 }
+
+# === Relatórios de laboratório fornecidos pelo pesquisador: 27/10/2026 ===
+# Origem: anexo enviado na conversa; texto extraído das 13 páginas e imagens
+# de páginas consultados. Leitura dirigida: fundamentos, procedimento e
+# resultados, pp. 4–11 internas. Autoria/ano/título conforme capa e folha de rosto.
+# Finalidade: referência didática local para Vcc/Icc/Pcc e equivalente série,
+# não caracterização dos MOTs LG. Não transferir 6,8 A ou tensão do relatório.
+# Atenção: reatância é associada à dispersão, não perda ativa no cobre;
+# há arredondamento prematuro no cálculo de Z/X e uso de j na reatância escalar.
+# Pendências: URL pública ou caminho persistente do original; anexo não
+# incorporado ao repositório. Título preserva a grafia apresentada no documento.
+pagano-franca-rodrigues2025-ensaio-curto:
+  type: Report
+  author: ["Pagano, Guilherme Borges", "França, Igor Olympio", "Rodrigues, João Pedro Silva"]
+  title: "Ensaio em curto de um transformardor monofásico: Experimental de Conversão de Energia e Transformadores"
+  date: 2025
+  organization: "Universidade Federal de Uberlândia"
+  language: pt-BR
+
+# Origem: segundo anexo da mesma conversa; texto extraído das 13 páginas e
+# imagens de páginas consultados. Leitura dirigida: §§1–1.3 e §§2–4, pp. 4–11
+# internas. Finalidade: V0/I0/P0 e ramo magnetizante; não ficha dos LG/DPC.
+# Ressalvas: trecho sobre entreferro inverte a relação de força magnetomotriz
+# para fluxo fixo; perdas em vazio não comprovam rendimento ou isolação;
+# corrente em vazio pequena não deve ser presumida para MOT. A medição V2
+# do relatório não é necessária para obter dados de entrada V0/I0/P0.
+# Pendências: URL pública ou caminho persistente do original; não transferir
+# resultados 220/110 V, 1,06 A ou 16 W. Título conforme capa, inclusive grafia.
+pagano-franca-rodrigues2025-ensaio-vazio:
+  type: Report
+  author: ["Pagano, Guilherme Borges", "França, Igor Olympio", "Rodrigues, João Pedro Silva"]
+  title: "Ensaio em vazio de um transformardor monofásico: Experimental de Conversão de Energia e Transformadores"
+  date: 2025
+  organization: "Universidade Federal de Uberlândia"
+  language: pt-BR
+
+# === Corrente em vazio de MOTs: pesquisa dirigida em 28/10/2026 ===
+# Origem: FAQ técnica RepairFAQ. Leitura dirigida: versão/data, High voltage
+# transformer e Testing the HV transformer using an AC current meter; não
+# leitura integral de todo o manual. Versão 3.67 de 02/08/2024.
+# Finalidade: exemplo de corrente em vazio crescente não linearmente de
+# 0,3 A/80 V até >4 A/120 V, sem diagnóstico automático de defeito.
+# Exemplar de 120 V, não referência numérica direta dos LG de 220 V/60 Hz;
+# não importar procedimentos de intervenção, bypass ou testes energizados.
+goldwasser2024-microwave-repairfaq:
+  type: Web
+  author: "Goldwasser, Samuel M."
+  title: "Notes on the Troubleshooting and Repair of Microwave Ovens"
+  date: 2024-08-02
+  language: en
+  url: { value: "https://www.repairfaq.org/sam/micfaq.htm", date: 2026-10-28 }
+
+# Origem: editora Thermal Science; PDF recuperado e metadados do portal lidos.
+# Leitura dirigida: resumo, seção Model description and loss measurement e
+# Tabela 1, pp. 3897–3899; não revisão integral do estudo térmico/CFD.
+# Finalidade: caso/modelo de 700 VA, entrada 190–240 V, I0=2,5 A, 50 Hz,
+# com descrição de saturação profunda; não faixa normativa nem medição dos LG.
+# Portal diverge na grafia de dois autores: nomes abaixo seguem a primeira
+# página do PDF (Boubkar Bahani; Mohammed Chraygane). Tabela informa 230/2200
+# como espiras, não como tensão; texto adjacente contém 230/220 V.
+# Não importar projeto de óleo, coeficientes térmicos ou melhorias aos MOTs.
+outzguinrimt2024-mot-cooling:
+  type: Article
+  author: ["Outzguinrimt, Hamid", "Lahame, Mouhcine", "Bahani, Boubkar", "Chraygane, Mohammed"]
+  title: "Enhancing microwave oven performance and transformer quality through efficient high voltage transformer cooling"
+  date: 2024
+  language: en
+  page-range: 3893-3905
+  serial-number: { doi: "10.2298/TSCI231021109O" }
+  parent: { type: Periodical, title: "Thermal Science", volume: 28, issue: "5A" }
+  url: { value: "https://thermalscience.rs/pdfs/papers-2024/TSCI231021109O.pdf", date: 2026-10-28 }
+
+# Origem: mensagem pública EEVblog, texto do autor lido; não inspeção do MOT.
+# Finalidade: relato de aproximadamente 4 A em vazio a 230 V em MOT usado em
+# soldador por pontos. Exemplar modificado, instrumentação/frequência não
+# suficientemente especificadas; evidência de ordem de grandeza, não aprovação
+# dos LG nem regra universal de material dos enrolamentos ou qualidade construtiva.
+pawelr982020-mot-idle:
+  type: Post
+  author: { name: "Pawelr98" }
+  title: "Re: MOT's stuff"
+  date: 2020-08-06
+  language: en
+  parent: { type: Thread, title: "EEVblog: MOT's stuff" }
+  url: { value: "https://www.eevblog.com/forum/projects/mots-stuff/msg3175730/#msg3175730", date: 2026-10-28 }
+
+# Origem: mensagem pública EEVblog; texto da mensagem e contexto consultados,
+# gráfico anexado não auditado. Finalidade: alerta sobre corrente magnetizante
+# não senoidal e limites de medição RMS/fator de crista. Discussão sobre MOT
+# rebobinado, não recomendação para adicionar espiras ou alterar nossos LG.
+floobydust2020-mot-magnetizing-current:
+  type: Post
+  author: { name: "floobydust" }
+  title: "Re: Adding Primary turns to a Microwave Oven Transformer, 22Volt secondary"
+  date: 2020-06-30
+  language: en
+  parent: { type: Thread, title: "EEVblog: Adding Primary turns to a Microwave Oven Transformer, 22Volt secondary" }
+  url: { value: "https://www.eevblog.com/forum/projects/adding-primary-turns-to-a-microwave-oven-transformer-22volt-secondary/msg3112076/#msg3112076", date: 2026-10-28 }
+
+# Origem: página técnica pessoal QSL; texto lido, gráficos em imagem não
+# auditados. Publicação inicial 09/2003, atualização declarada 02/2006.
+# Finalidade: registrar diferenças de excitação entre MOTs e dependência da
+# tensão. Autor chama V x I de watts/perdas sem informar fator de potência;
+# portanto números de potência não usados como evidência quantitativa de
+# perdas ativas. MOTs desmontados/modificados; conclusões sobre ausência de
+# saturação pela linearidade de V2 não adotadas. Não copiar modificações/testes.
+wokoun2003-mot-investigations:
+  type: Web
+  author: "Wokoun, P."
+  title: "Investigations on Using a Salvaged Microwave Oven Transformer (MOT)"
+  date: 2003-09
+  language: en
+  url: { value: "https://www.qsl.net/kh6grt/page4/xfmr/xfmr.htm", date: 2026-10-28 }
+
+# Origem: artigo comercial GNS Components, texto lido. Finalidade: registrar
+# alegação genérica de 2–4 A e 30–60% da corrente de carga em MOTs de 220 V.
+# Não apresenta série de ensaios, instrumento ou tolerância de fabricante;
+# não usar 4 A como limite de aprovação/reprovação dos EBJ. Procedimentos
+# propostos de ligação à rede/núcleo, reparo de alumínio ou isolação não adotados.
+gns2023-mot-characteristics:
+  type: Web
+  author: { name: "GNS Components Limited" }
+  title: "Characteristics and Judgment Method of Microwave Transformer"
+  date: 2023-03-13
+  language: en
+  url: { value: "https://www.ictransistors.com/info/characteristics-and-judgment-method-of-microwa-80013170.html", date: 2026-10-28 }
+
+# Origem: pesquisa de motor para SRSG, 28/10/2026. Leitura dirigida da ficha
+# HTML do fabricante: síncrono, 25 W, 115 V monofásico, 60 Hz, 1800 rpm,
+# eixo sem redutor. Produto descontinuado. Finalidade: referência verificável
+# de categoria, não seleção. Pendências: torque/inércia admissível do rotor,
+# repetibilidade de fase, alimentação compatível e disponibilidade brasileira;
+# manuais e catálogo vinculados não lidos integralmente.
+oriental-5sk25a-aula:
+  type: Web
+  author: { name: "Oriental Motor USA Corp." }
+  title: "Item # 5SK25A-AULA, Synchronous Motor"
+  language: en
+  url: { value: "https://catalog.orientalmotor.com/item/all-categories-legacy-products/all-categories-synchronous-motors-legacy-/5sk25a-aula", date: 2026-10-28 }
+
+# Origem: mesma pesquisa; texto do anúncio lido. Usado 5SK25A-A, 25 W,
+# 100/110 V, 1500/1800 rpm, anunciado por US$ 250,44 nos EUA. Finalidade:
+# referência comercial estrangeira, não preço entregue no Brasil. Pendências:
+# estado real, envio, tributos, compatibilidade e ensaios; variante não é
+# automaticamente idêntica ao 5SK25A-AULA da ficha do fabricante.
+mara-oriental-5sk25a-a:
+  type: Web
+  author: { name: "Mara Industrial" }
+  title: "Oriental Motor 5SK25A-A Synchronous Motor 5SK25AA - Used"
+  language: en
+  url: { value: "https://maraindustrial.com/product/motors/38638-oriental-motor-5sk25aa-synchronous-motor-5sk25aa-used.html", date: 2026-10-28 }
+
+# Origem: mesma pesquisa; texto comercial lido. Finalidade: excluir confusão
+# com motorredutor síncrono de baixa rotação: 220 V, 30 rpm, R$ 280,07.
+# Não indicado para acionamento direto do SRSG estudado. Pendências: ficha
+# do fabricante e estoque efetivo; preço sem frete, não especificação de compra.
+inventor-sincrono-sg30r220v:
+  type: Web
+  author: { name: "Loja do Inventor" }
+  title: "Motor elétrico síncrono 220V 30RPM SG BI-direcional"
+  language: pt-BR
+  url: { value: "https://www.lojadoinventor.com.br/motor-sincrono-c-caixa-de-reducao/motor-eletrico-sincrono-220v-30rpm-sg-bi-direcional", date: 2026-10-28 }
+
+# Origem: mesma pesquisa; descrição HTML lida, manuais vinculados não lidos.
+# Finalidade: referência brasileira de custo de alternativa servo: kit 400 W,
+# 3000 rpm, 220 V, motor 60SM-M0130NAL, driver SDD04NK7D e cabos, R$ 3440,90.
+# Interface mostra esgotado, embora JSON-LD declare estoque: confirmar com loja.
+# Pendências: tecnologia do motor e funções do driver por documentação técnica,
+# controle externo de posição referido à rede, imunidade RF e adequação mecânica.
+# Alimentação em 60 Hz não garante sincronismo do eixo com a rede; não é SRSG
+# pronto nem demonstra necessidade de 400 W. Preço não inclui integração/rotor.
+policomp-kit-servo-400w:
+  type: Web
+  author: { name: "Policomp Componentes" }
+  title: "Servo motor 400W 1.27N.m 3000RPM 60mm"
+  language: pt-BR
+  url: { value: "https://www.lojapolicompcomponentes.com.br/produtos/servo-motor-400w-1-27n-m-3000-rpm/", date: 2026-10-28 }
+
+# === Revisão dos métodos de MMC e rotativo: fontes adicionais ===
+# Relatório: docs/revisao-referencias-mmc-rotativo.md. Consulta dirigida;
+# não foram executadas simulações nem homologadas montagens dos autores.
+
+# Origem: ligação em burnett-offset e burnett-async. Texto integral da página
+# de método/índice consultado. Finalidade: divisão explícita entre recarga
+# (~100 us) e pulso RF (~100 ns), modelo série de fonte e limites do gap.
+# Arquivos originais async.sch, sync100.sch, sync200.sch, unevn200.sch,
+# missed.sch, coupling.sch e optimal3.sch lidos como texto, não executados.
+# Não confundir os valores iniciais dos arquivos com todas as curvas publicadas.
+# Publicação não estabelecida pela data interna do arquivo de simulação.
+burnett-simulations:
+  type: Web
+  author: "Burnett, Richie"
+  title: "Computer based simulation"
+  language: en
+  url: { value: "https://www.richieburnett.co.uk/sims.html", date: 2026-10-28 }
+
+# Origem: arquivo original ligado em burnett-simulations. Leitura do esquema
+# textual: VSIN 14142 Vpk/50 Hz, L=159 H, R=2000 ohms, C=28 nF,
+# chave com RON=1/ROFF=1e9 ohms e VPULSE PER=3 ms/PW=100 us.
+# Finalidade: conferir o modelo de recarga e a duração finita da condução.
+# Não foi carregado/executado no Microsim; valores não adotados para os LG.
+burnett-async-schematic:
+  type: Web
+  author: "Burnett, Richie"
+  title: "ASYNC.SCH: asynchronous rotary simulation"
+  language: en
+  url: { value: "https://www.richieburnett.co.uk/async.sch", date: 2026-10-28 }
+
+# Origem: arquivo original ligado em burnett-simulations. Leitura do esquema
+# textual: tanque/ressonador acoplados, k=0,1, Cp=44 nF, fechamento em 100 us
+# e abertura em 259 us. Finalidade: distinguir pulso RF de recarga e verificar
+# duração prescrita do gap. Não foi executado; não é tempo do nosso gap.
+burnett-coupling-schematic:
+  type: Web
+  author: "Burnett, Richie"
+  title: "COUPLING.SCH: primary and secondary interaction"
+  language: en
+  url: { value: "https://www.richieburnett.co.uk/coupling.sch", date: 2026-10-28 }
+
+# Origem: índice de Gary Lau, localizado durante reconsulta de lau-design.
+# Texto da página lido; fotos, diagramas e scans do catálogo não auditados.
+# Finalidade: MMC 16s12p com 192 WIMA FKP-1 de 15 nF/1600 V (~11,25 nF),
+# critérios de perdas/temperatura e ressalvas do autor sobre tensão/reversão.
+# Publicação não estabelecida; relato de aquecimento não é ensaio de vida.
+# Não adotar afirmações de descarga garantida nem a soma CC como margem RF.
+lau-mmc:
+  type: Web
+  author: "Lau, Gary"
+  title: "My Multi-Mini Polypropylene Capacitor"
+  language: en
+  url: { value: "https://www.laushaus.com/tesla/mmc_cap.htm", date: 2026-10-28 }
+
+# Origem: ligação no índice e em burnett-simulations. Texto e tabelas lidos;
+# modelo SCH ligado não executado. Finalidade: varredura Cp/limiar com modelo
+# NST e one-shot de 100 us, confronto com medidas em excitação reduzida e
+# nota final do autor reconhecendo não linearidade dos shunts ausente no modelo.
+# Não converter valores simulados ou hipóteses de gap estático em garantia
+# de operação; data editorial não verificada.
+lau-gap-simulation:
+  type: Web
+  author: "Lau, Gary"
+  title: "What capacitor size is best?"
+  language: en
+  url: { value: "https://www.laushaus.com/tesla/gapsim.htm", date: 2026-10-28 }
+
+# Origem: índice de Gary Lau. Texto consultado, incluindo descrições de formas
+# de onda e regimes sem disparo; imagens não recalibradas. Finalidade: ajuste
+# de fase do SRSG, dwell e relação com a carga. Página reúne versões de 2001
+# e maio/2004; não adotar uma data única de publicação sem confirmação.
+# Bancos/rotores de épocas diferentes não foram fundidos. Procedimentos
+# energizados e alegações de tempo seguro de descarga não são protocolo nosso.
+lau-synchronous-gap:
+  type: Web
+  author: "Lau, Gary"
+  title: "My Synchronous Rotary Spark Gap"
+  language: en
+  url: { value: "https://www.laushaus.com/tesla/sync_gap.htm", date: 2026-10-28 }
+
+# Origem: ficha ligada no índice do autor; texto/tabela lidos. Finalidade:
+# relacionar MMC ~12,5 nF (4 ramos de 15 capacitores 47 nF/1500 V), reator
+# 30 H e repetição 100–500/s em fonte CC. ~1 kW a 400/s é dado aproximado
+# declarado, não medição auditada. Não é fonte de dois MOTs/CA direta.
+# Sem data editorial confirmada; fonte/rotor não foram homologados.
+conner-tesla-two-spec:
+  type: Web
+  author: "Conner, Steve"
+  title: "Tesla Two"
+  language: en
+  url: { value: "https://scopeboy.com/tesla/tc2tech.html", date: 2026-10-28 }
+
+# Origem: atualização ligada no índice do autor; texto lido. Finalidade:
+# adicionar o quarto ramo do MMC não aumentou os arcos imediatamente;
+# relato de sintonia dinâmica pelo carregamento dos streamers. Não isola
+# quantitativamente Cp/potência nem valida intervenções com bobina energizada.
+# Publicação não estabelecida; não adotar como procedimento de ajuste.
+conner-tesla-two-upgrade:
+  type: Web
+  author: "Conner, Steve"
+  title: "More Power Czito!!!"
+  language: en
+  url: { value: "https://scopeboy.com/tesla/t21m.html", date: 2026-10-28 }
+
+# Origem: referência [33] de Wasatonic, conferida no livro e no site oficial.
+# Editora informa publicação em 21/09/2007, 1a edição, ISBN abaixo e copyright
+# 2008; Wasatonic cita 2008. date registra a publicação informada pela editora.
+# Cópia consultada: https://hro-cigre.hr/wp-content/uploads/2021/07/vdocuments.mx_the-ultimate-tesla-coil-design-and-construction-guide.pdf
+# Leitura dirigida: p. 23–24, 162–167, 198–203 e início de 210–212, sem
+# leitura integral ou execução das planilhas. Eq. 5.21/Fig. 5-25 e p. 201
+# também conferidas na imagem. Finalidade: rastrear Cmax=I/(V*BPS), cujas
+# variáveis são RMS na convenção do autor, e o gráfico usado por Wasatonic.
+# Pendências/crítica: heurística não identifica corrente admissível dos LG;
+# eqs. 6.10–6.13 têm inconsistências dimensionais de força/margem e não devem
+# dimensionar nosso rotor. A suposição de gap estático fixo a 120 BPS não é
+# universal. Não se adotam as práticas de segurança/construção do livro.
+tilbury-guide:
+  type: Book
+  author: "Tilbury, Mitch"
+  title: "The ULTIMATE Tesla Coil Design and Construction Guide"
+  date: 2007-09-21
+  edition: 1
+  publisher: "McGraw-Hill"
+  language: en
+  serial-number: { isbn: "9780071497374" }
+  url: { value: "https://www.mheducation.com/highered/mhp/product/ultimate-tesla-coil-design-construction-guide.html", date: 2026-10-28 }
+
+# === Acionamento do rotativo: mercado brasileiro, consulta em 29/10/2026 ===
+# Origem: comparação solicitada pelo pesquisador; síntese em
+# docs/opcoes-motor-rotativo-brasil.md. Ofertas não são datasheets nem
+# validação para centelhador; preços sem frete, sujeitos a estoque/variante.
+# Sem data de publicação confirmada: registrar apenas a data de acesso.
+
+# Leitura dirigida: preço, título e detalhes do produto na página da loja.
+# Motor com escovas, pedal, correia e fixação; 100 W/7000 rpm declarados;
+# R$81 Pix/R$90 cartão. Finalidade: candidato de menor desembolso inicial.
+# Pendências: torque contínuo, mancais, eixo, regime térmico, regulação,
+# tensão de placa e adequação do pedal. Não é capacidade comprovada de rotor.
+dimaq-lanmax-motor-costura-100w:
+  type: Web
+  author: { name: "Dimaq" }
+  title: "Motor Lanmax para máquina de costura doméstica completo 110V 100W 7000 RPM"
+  language: pt-BR
+  url: { value: "https://dimaqmaquinas.com.br/motor-lanmax-para-mquina-de-costura-domstica-completo-110v-100w-7000-rpm-081847a7221d6e96", date: 2026-10-29 }
+
+# Leitura dirigida: preço e especificações comerciais. WS4722/WS4722U,
+# 1100 W, 2800–11000 rpm em seis estágios, M14/furo de 22,2 mm;
+# R$532,54 à vista/R$549,01 parcelado. Finalidade: esmerilhadeira regulável.
+# Nos relacionados da mesma página: WS4750 de 900 W/12000 rpm sem seleção
+# anunciada, por R$319,14 à vista; ficha própria não consultada.
+# Pendências: manual do fabricante, RPM sob carga, realimentação e resposta
+# a falhas; seis estágios não comprovam ajuste contínuo ou precisão de RPM.
+chiareli-wesco-ws4722:
+  type: Web
+  author: { name: "Chiareli Ferramentas" }
+  title: "Esmerilhadeira Angular Elétrica WESCO WS4722 125mm 1100W com Velocidade Variável"
+  language: pt-BR
+  url: { value: "https://www.chiareli.com/eletrica/esmerilhadeira-wesco-ws4722u-127v", date: 2026-10-29 }
+
+# Leitura dirigida: ficha oficial do fabricante, não manual integral.
+# 900 W absorvidos, 450 W úteis, 2800–11000 rpm em vazio e M14.
+# Finalidade: confirmar que potência absorvida não é potência no eixo e
+# distinguir variante S com seleção de velocidade. Sem preço oficial adotado.
+# Pendências: manual e desempenho do conjunto com carga real; não homologado
+# para uso com rotor de centelhador ou acessório de fabricação própria.
+bosch-gws-9-125-s:
+  type: Web
+  author: { name: "Bosch Professional" }
+  title: "PRO GWS 9-125 S: esmerilhadeira angular"
+  language: pt-BR
+  url: { value: "https://www.bosch-professional.com/br/pt/products/gws-9-125-s-06013961D0", date: 2026-10-29 }
+
+# Leitura dirigida: descrição e preço na página da loja. 1000–3000 rpm
+# explicitamente em vazio, 600 W; R$615,36 Pix/R$641. Finalidade: alternativa
+# de menor rotação com controle original. Não é politriz roto-orbital.
+# Pendências: regulação, montagem, janela/extinção e RPM sob carga.
+policenter-stanley-stgp612k:
+  type: Web
+  author: { name: "Policenter" }
+  title: "Politriz 5\" 600W - STGP612K-BR - Stanley"
+  language: pt-BR
+  url: { value: "https://www.policenter.com.br/politriz-5-600w-stgp612k-br-stanley", date: 2026-10-29 }
+
+# Leitura dirigida: ficha e itens inclusos; 550 W/5000 rpm, motor, control
+# box, acionador e sincronizador de agulha. Página estava indisponível,
+# sem preço utilizável. Finalidade: referência de conjunto servo externo.
+# Pendências: manual, funcionamento contínuo, RPM e imunidade a RF.
+# Sincronizador de agulha NÃO demonstra sincronismo com a fase da rede.
+plamaq-jack-jk513a1:
+  type: Web
+  author: { name: "Plamaq Máquinas de Costura" }
+  title: "Servo Motor Máquina de Costura Industrial 550W Com Sincronizador Jack JK-513A-1"
+  language: pt-BR
+  url: { value: "https://www.plamaq.com.br/servo-motor-550w-sincronizador-jack-jk513a-1", date: 2026-10-29 }
+
+# Leitura dirigida do HTML: descrição, faixa 500–4500 rpm/550 W e preço
+# R$1322,99 Pix. Página informa produto indisponível. Finalidade: contraponto
+# de custo de conjunto brushless. Não se adotou torque anunciado de 6 N.m
+# como contínuo em toda a faixa; exigiria curva e condições do fabricante.
+# Pendências: estoque, itens/variante exatos, manual e feedback de velocidade.
+msmaquinas-servo550w:
+  type: Web
+  author: { name: "MS Máquinas de Costura" }
+  title: "Motor Servo Econômico pra todas as Máquinas de Costura Industriais 550w-"
+  language: pt-BR
+  url: { value: "https://www.msmaquinasdecostura.com.br/motor-servo-economico-pra-todas-as-maquinas-de-costura-industriais-550w", date: 2026-10-29 }
+
+# Somente título, preço e trechos indexados pelo buscador: cerca de
+# R$668,68–754 no anúncio. Finalidade: faixa inferior anunciada de servo
+# 550 W/220 V; não confirmação de estoque, kit, impostos ou checkout.
+# Pendências: abrir ficha/manual, confirmar controlador e modelo exatos.
+shopee-servo-costura-550w:
+  type: Web
+  title: "Motor Servo Máquina de Costura Industrial 550W - 220v"
+  language: pt-BR
+  parent: { type: Web, title: "Shopee Brasil" }
+  url: { value: "https://shopee.com.br/Motor-Servo-M%C3%A1quina-de-Costura-Industrial-550W-220v-i.683028644.22893250413", date: 2026-10-29 }
+
+# Leitura dirigida do HTML da página: R$661,49 Pix, indisponível,
+# 400 W e 0–3450 rpm; inclui par de carvões. Finalidade: alertar que
+# o rótulo comercial "servo" não comprova motor sem escovas/encoder.
+# Pendências: topologia, controlador, manual e precisão reais.
+msmaquinas-fox-fy905:
+  type: Web
+  author: { name: "MS Máquinas de Costura" }
+  title: "Motor Servo Eletrônico com Controle de Velocidade- FY905"
+  language: pt-BR
+  url: { value: "https://www.msmaquinasdecostura.com.br/motor-servo-eletronico-com-controle-de-velocidade-fy905", date: 2026-10-29 }
+
+# Leitura dirigida do HTML: título, variantes, preços e prazo. Página anuncia
+# inversor 0,75 kW, entrada mono 220 V/saída tri 220 V, a partir de R$559,55
+# Pix e prazo de 15 dias úteis. Há variantes 750/1500 W com preços próximos:
+# confirmar associação variante–preço antes de orçamento definitivo.
+# Finalidade: componente de custo do acionamento de indução trifásico.
+# Pendências: fabricante/manual, variante, proteções e imunidade a RF.
+igbtsolutions-inversor-075kw:
+  type: Web
+  author: { name: "IGBT Solutions" }
+  title: "Inversor de Frequência 0,75kW RS485 – Entrada Monofásica 220V e Saída Trifásica para Motor 750W"
+  language: pt-BR
+  url: { value: "https://www.igbtsolutions.com.br/inversor-de-frequencia-075kw-rs485-entrada-monofasica-220v-e-saida-trifasica-para-motor-750w", date: 2026-10-29 }
+
+# Somente trechos indexados: anúncios na ordem de R$425–450 para 1 cv.
+# Finalidade: ancorar estimativa de aquisição usada, não selecionar uma unidade.
+# Pendências: polos, estado, tensão/ligação, estoque local, frete e revisão;
+# não atribuir esses valores a um motor novo ou necessariamente de dois polos.
+olx-motor-trifasico-1cv:
+  type: Web
+  title: "Motor trifasico 1cv no Brasil"
+  language: pt-BR
+  parent: { type: Web, title: "OLX" }
+  url: { value: "https://www.olx.com.br/anuncios/motor-trifasico-1cv", date: 2026-10-29 }
+
+# Somente título/trechos indexados: kit 775 + PWM de 20 A, cerca de R$199,23.
+# Finalidade: mostrar que ainda falta somar fonte e adaptação mecânica.
+# Pendências: fabricante/código do motor, curva torque–RPM, corrente de partida,
+# rotação em vazio, rating real do PWM e estoque; "775" não é um datasheet.
+shopee-motor775-pwm20a:
+  type: Web
+  title: "Motor 12v Dc 775 12000rpm + Controlador Velocidade Pwm 20A"
+  language: pt-BR
+  parent: { type: Web, title: "Shopee Brasil" }
+  url: { value: "https://shopee.com.br/Motor-12v-Dc-775-12000rpm-Controlador-Velocidade-Pwm-20A-i.495133836.22893855133", date: 2026-10-29 }
+
+# Somente título/trechos indexados: 300 W/3450 rpm, cerca de R$222,21 Pix.
+# Finalidade: alternativa de bancada de velocidade aproximadamente fixa.
+# Pendências: manual, tipo de motor, regime térmico, eixo e estoque.
+# Não comprova compatibilidade com dimmer nem sincronismo com a rede.
+shopee-kala-motoesmeril300w:
+  type: Web
+  title: "Moto Esmeril 6 POL 300W 3450 RPM Bivolt KALA"
+  language: pt-BR
+  parent: { type: Web, title: "Shopee Brasil" }
+  url: { value: "https://shopee.com.br/Moto-Esmeril-6-POL-300W-3450-RPM-Bivolt-KALA-i.357239640.13909737172", date: 2026-10-29 }
+
+# Origem: busca específica por motor de costura em rotativo, 29/10/2026.
+# Leitura do texto original da mensagem: autor identificado apenas como
+# "doug"/"Doug J.", sem inferir nome civil. Relata possuir motor de costura
+# de mais de 13000 rpm em vazio e pede ideias para construir um RSG.
+# Finalidade: precedente explícito da PROPOSTA; não é relato de construção
+# concluída nem demonstração de desempenho. Não é o Lanmax brasileiro.
+doug2018-sewing-motor-rsg-proposal:
+  type: Post
+  author: { name: "doug" }
+  title: "[TCML] Rotary spark gap"
+  date: 2018-09-17
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2018/Sep/msg00022.php", date: 2026-10-29 }
+
+# Origem: resposta à mensagem anterior; texto original lido.
+# Finalidade: alerta de sobretensão por baixa cadência/eventos perdidos no
+# caso NST discutido. Não comprova ensaio com motor de costura nem torna
+# obrigatórios 1800/3600 rpm para qualquer RSG assíncrono. Não se adotam
+# ajuste de gap/proteções ou aconselhamento operacional como protocolo nosso.
+lau2018-sewing-motor-rsg-response:
+  type: Post
+  author: "Lau, Gary"
+  title: "Re: [TCML] Rotary spark gap"
+  date: 2018-09-17
+  language: en
+  parent: { type: Thread, title: "Tesla Coil Mailing List" }
+  url: { value: "https://www.pupman.com/listarchives/2018/Sep/msg00023.php", date: 2026-10-29 }
+
+# Origem: consulta técnica sobre dimmer em motor universal, 29/10/2026.
+# Leitura: descrição e recursos da página oficial recuperados no índice de
+# busca; acesso HTTP direto expirou. Não é leitura do manual ou do firmware.
+# Confirma controle de fase por TRIAC, modos aberto/fechado com tacômetro,
+# Hall ou sensor óptico, e uso do modo aberto como dimmer de lâmpada.
+# Finalidade: distinguir ajuste de potência/tensão de regulação de RPM.
+# Pendências: manual e seleção de controlador real; não homologar qualquer
+# módulo comercial para o motor, rede ou ambiente RF do nosso projeto.
+st-steval-ihm041v1:
+  type: Web
+  author: { name: "STMicroelectronics" }
+  title: "STEVAL-IHM041V1: universal motor driver with speed control based on the STM8 and Triac (US version)"
+  language: en
+  url: { value: "https://www.st.com/en/evaluation-tools/steval-ihm041v1.html", date: 2026-10-29 }
+
+# === Vídeos e documentação de construção de RSG: consulta em 29/10/2026 ===
+# Origem: busca solicitada por tutoriais, prioritariamente esmerilhadeira e
+# motor de costura. Títulos/canais via oEmbed; descrição, duração e datas
+# via videoDetails/playerMicroformatRenderer do HTML público do YouTube.
+# Não houve reprodução/análise integral dos vídeos. As tentativas de recuperar
+# legendas dos quatro vídeos com miniatura examinada retornaram corpo vazio.
+# Não inferir tipo de motor, resistência mecânica ou segurança pelas miniaturas.
+
+# Descrição apresenta passo a passo com ferramentas comuns, sem torno; 13min28s.
+# Miniatura examinada: rotor tipo haste e suportes de eletrodos fixos.
+# Finalidade: candidato principal de tutorial mecânico geral; motor não
+# identificado pela descrição consultada. Pendência: revisar integral antes
+# de adotar detalhes de cubo, materiais, fixações e contenção.
+buildingstuff2025-simple-rsg:
+  type: Video
+  author: { name: "Building Stuff" }
+  title: "Making a Simple Rotary Spark Gap with Tungsten Electrodes"
+  date: 2025-11-27
+  language: en
+  parent: { type: Web, title: "YouTube" }
+  url: { value: "https://www.youtube.com/watch?v=HoKEk3zelFY", date: 2026-10-29 }
+
+# Mesmo canal @CreationsByAnNg; 8min43s. Descrição diz construir pequeno RSG
+# usando eletrodo de broca de tungstênio; material é alegação do autor, não
+# confirmação de composição. Miniatura vista, com motor e módulo de controle;
+# tipo/modelo do motor não identificado. Finalidade: segundo tutorial compacto.
+# Pendências: integral, controle, materiais e adequação à potência do projeto.
+# Acoplamento (29/10/2026): examinados quadros de prévia/storyboard,
+# especialmente ~3min30s–6min30s. Veem-se motor cilíndrico e conjunto central
+# circular separados durante a apresentação; origem, fabricação, tolerâncias
+# e retenção desse conjunto não identificadas com segurança na resolução.
+# Não houve análise do áudio. Cartela final (~8min40s) diz que o gap funcionou,
+# mas não melhorou o desempenho da bobina e foi deixado de lado; não usar
+# este vídeo como demonstração de ganho de desempenho do nosso projeto.
+buildingstuff2026-small-rsg:
+  type: Video
+  author: { name: "Building Stuff" }
+  title: "Building a Small Rotary Spark Gap"
+  date: 2026-09-04
+  language: en
+  parent: { type: Web, title: "YouTube" }
+  url: { value: "https://www.youtube.com/watch?v=EJ-ZN3U0gWw", date: 2026-10-29 }
+
+# 14min40s; miniatura examinada. Descrição do autor pede ajuda para fabricar
+# acoplamento e furar eletrodos com precisão por falta de torno/furadeira de
+# bancada. Finalidade: diário de construção/dificuldades, NÃO tutorial pronto
+# ou projeto qualificado. Não atribuir motor de costura/esmerilhadeira sem
+# identificação adicional; montagem, materiais e regime não auditados.
+nahv2026-rsg-build:
+  type: Video
+  author: { name: "Neurodivergence and High Voltage" }
+  title: "How to build a Tesla coil at home... Rotary Spark Gap build."
+  date: 2026-08-06
+  language: en
+  parent: { type: Web, title: "YouTube" }
+  url: { value: "https://www.youtube.com/watch?v=jud17JdQlxs", date: 2026-10-29 }
+
+# 3min01s. Título identifica motor de furadeira, não motor de costura.
+# Finalidade: alternativa em português de acionamento por ferramenta elétrica;
+# descrição não fornece passo a passo. Classificar como apresentação de montagem,
+# não tutorial completo. Pendências: conteúdo integral e validação mecânica/
+# elétrica; o título "safety gap" não comprova proteção adequadamente definida.
+kreuz2016-rsg-drill:
+  type: Video
+  author: "Kreuz, Alexandre"
+  title: "Centelhador rotativo com motor de furadeira + safety gap"
+  date: 2016-05-18
+  language: pt-BR
+  parent: { type: Web, title: "YouTube" }
+  url: { value: "https://www.youtube.com/watch?v=Df8P097XGew", date: 2026-10-29 }
+
+# 4min32s. Descrição confirma dois MOTs + dobrador e ARSG com esmerilhadeira,
+# 12000 rpm declarados e oito eletrodos. Finalidade: vídeo de demonstração
+# com acionamento desejado; complementado pelo relato textual do autor abaixo.
+# Não é tutorial completo nem ensaio independente. Não importar fonte, rotor,
+# MMC, filtros ou potência/desempenho para a nossa montagem.
+profdc9-2018-dual-mot-arsg-video:
+  type: Video
+  author: { name: "profdc9" }
+  title: "Dual MOT Asynchronous Rotary Spark Gap Tesla Coil"
+  date: 2018-03-03
+  language: en
+  parent: { type: Web, title: "YouTube" }
+  url: { value: "https://www.youtube.com/watch?v=Lwn5l3feWY8", date: 2026-10-29 }
+
+# Texto do tópico e respostas do autor lidos. Postagem inicial de 04/03/2018,
+# resposta #5/05-03: confirma controlador de velocidade por TRIAC na
+# esmerilhadeira, faixa estimada pelo autor de 3000–11000 rpm. Há diferença
+# para os 12000 rpm da descrição do vídeo; não tratar como medida calibrada.
+# Finalidade: precedente direto de esmerilhadeira + controle externo, com
+# vídeo, esquema e molde anexados. PDFs anexos não baixados/examinados.
+# Pendências: medições de RPM, mecânica, fonte/MMC e contenção; não adotar
+# balanceamento com ferramenta encostada ao rotor girando ou outras práticas
+# improvisadas. Divergência G10/fenólico do relato não resolve material real.
+profdc9-2018-arsg-forum:
+  type: Post
+  author: { name: "profdc9" }
+  title: "Asynchronous Rotary Spark Gap Tesla Coil"
+  date: 2018-03-04
+  language: en
+  parent: { type: Thread, title: "High Voltage Forum" }
+  url: { value: "https://highvoltageforum.net/index.php?topic=273.0", date: 2026-10-29 }
+
+# 9min17s; miniatura vista, título/descrição consultados. Descrição apenas
+# alega alta eficiência, sem dados suficientes para confirmá-la. Finalidade:
+# vídeo complementar de gap variável; tipo de motor não identificado.
+# Não ranqueado como tutorial de esmerilhadeira ou motor de costura.
+tannertech2018-variable-rsg:
+  type: Video
+  author: { name: "Tanner Tech" }
+  title: "Variable Rotary Spark Gap for Tesla Coil"
+  date: 2018-02-08
+  language: en
+  parent: { type: Web, title: "YouTube" }
+  url: { value: "https://www.youtube.com/watch?v=c76sWMZId0s", date: 2026-10-29 }
+
+# 5min27s; descrição identifica dois MOTs de alimentação + terceiro como
+# ballast, mas não especifica motor do rotativo. Finalidade: exemplo adicional
+# de RSG/MOT, não tutorial do acionamento desejado nem fonte homologada.
+# Pendências: integral, motor, medições e análise dos componentes/proteções.
+p2design2013-dual-mot-rsg:
+  type: Video
+  author: { name: "P2 Design Technologies" }
+  title: "Dual MOT Tesla Coil Rotary Spark Gap (RSG)"
+  date: 2013-04-30
+  language: en
+  parent: { type: Web, title: "YouTube" }
+  url: { value: "https://www.youtube.com/watch?v=FLOc0Too6YQ", date: 2026-10-29 }
+
+# Página textual consultada, com vídeos incorporados cujos IDs não foram
+# resolvidos nesta coleta. Finalidade: documentação complementar de conceito,
+# suportes e comando; descreve variac, não identifica motor de costura.
+# Sem data editorial confirmada. Não adotados conexões/proteções e materiais;
+# contagem de oportunidades depende do circuito e da posição dos eletrodos.
+sparkyprojects-rotary-spark-gaps:
+  type: Web
+  author: { name: "Sparky Projects" }
+  title: "Rotary Spark Gaps"
+  language: en
+  url: { value: "https://sparky-projects.co.uk/index.php?page=rotary-spark-gaps", date: 2026-10-29 }
+
+# Origem: busca de alternativa ao cubo customizado do vídeo anterior.
+# Página oficial de categoria e descrições dos produtos consultadas em texto:
+# cubos flangeados para eixos de 3/4/5/6/6,35/8 mm, fixação ao eixo por
+# parafuso prisioneiro e furos roscados na face para roda/mecanismo.
+# Finalidade: exemplo verificável da interface comercial eixo–cubo–peça,
+# não recomendação de compra/importação nem do produto exato para o RSG.
+# Pendências: RPM admissível, balanceamento, tolerâncias, retenção, cargas
+# e isolação do conjunto; essas capacidades não foram estabelecidas pela
+# página. Não transpor aplicação em rodas de robô para rotor de AT.
+pololu-universal-mounting-hubs:
+  type: Web
+  author: { name: "Pololu Corporation" }
+  title: "Pololu Universal Mounting Hubs"
+  language: en
+  url: { value: "https://www.pololu.com/category/137/pololu-universal-mounting-hubs", date: 2026-10-29 }
+
+# Origem: video enviado pelo pesquisador ao propor RSG de eixo vertical.
+# Titulo/canal por oEmbed; descricao, duracao (2min24s) e data pelo HTML
+# publico do YouTube. Imagens fornecidas pelo usuario foram examinadas como
+# referencia visual; nao houve reproducao/analise integral ou leitura do audio.
+# Finalidade: contexto visual de centelhador e modularidade. Os 200 W e
+# ~200 BPS pertencem ao titulo, nao sao medicoes verificadas nesta consulta.
+# Nao inferir motor 795, materiais, esquema, isolamento ou resistencia mecanica.
+completelyfluxed2021-rotary-gap:
+  type: Video
+  author: { name: "Completely_Fluxed" }
+  title: "200W Rotary Spark Gap Switch [~200 BPS]"
+  date: 2021-12-17
+  language: en
+  parent: { type: Web, title: "YouTube" }
+  url: { value: "https://www.youtube.com/watch?v=SuvNia-Q3lk", date: 2026-10-29 }
+
+# Mesma origem e alcance: titulo/canal por oEmbed, metadados de publicacao
+# e descricao pelo HTML publico; duracao 3min33s. Descricao associa o gap
+# a bobina de dois MOTs, sem identificar no texto tipo/codigo do motor.
+# Finalidade: referencia de apresentacao construtiva e layout modular.
+# Fotografias do usuario nao certificam material da placa ou do cubo;
+# nao se copiou ligacao eletrica por aparencia dos fios. Sem revisao integral
+# do video, seguranca ou medicao de cadencia/velocidade.
+ritchie2013-arsg-tour:
+  type: Video
+  author: "Ritchie, Pete"
+  title: "Asynchronous Rotary Spark Gap Tour!"
+  date: 2013-02-15
+  language: en
+  parent: { type: Web, title: "YouTube" }
+  url: { value: "https://www.youtube.com/watch?v=f9VKxIGuSRg", date: 2026-10-29 }
