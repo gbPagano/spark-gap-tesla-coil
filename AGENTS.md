@@ -12,3 +12,11 @@
   YAML, sem apresentar metadados/resumo consultados como leitura integral.
 - Manter `full: false` na bibliografia de `tcc/main.typ`: somente obras citadas
   devem aparecer nas referências do documento final.
+
+# Dimensionamento do primário
+
+- Ao apresentar ou comparar Lp, incluir a metragem aproximada do tubo de cobre
+  necessário e uma estimativa para orçamento de compra. Explicitar a geometria,
+  o diâmetro do tubo, o espaçamento e as folgas adotadas; distinguir comprimento
+  bobinado, conexões/reserva e margem de sintonia. Hipóteses ilustrativas não
+  constituem dimensões escolhidas nem autorização de compra.
