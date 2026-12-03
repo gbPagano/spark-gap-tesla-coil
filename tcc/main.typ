@@ -30,8 +30,9 @@
 = Introdução
 
 Este trabalho aborda o projeto e a construção de uma bobina de Tesla com
-centelhador e a validação experimental de seu modelo de circuitos ressonantes
-acoplados, com foco nas frequências naturais e no amortecimento.
+centelhador rotativo (_rotary spark gap_) e a validação experimental do modelo
+de circuitos ressonantes acoplados, com foco nas frequências naturais e no
+amortecimento.
 
 == Contextualização e aplicações
 
@@ -98,15 +99,15 @@ acoplado.
 
 Essas condições delimitam o problema de pesquisa: em que medida um modelo
 linear de circuitos RLC magneticamente acoplados descreve as frequências
-naturais e o amortecimento de um protótipo de bobina de
-Tesla com centelhador, em ensaios de caracterização em baixa energia, sem
+naturais e o amortecimento de um protótipo de bobina de Tesla com
+centelhador rotativo, em ensaios de caracterização em baixa energia, sem
 descargas no secundário, considerando a variação do acoplamento, as
 configurações do terminal capacitivo e as incertezas associadas às medições?
 
 == Objetivos
 
 Para investigar o problema proposto, será construído um protótipo de duas
-bobinas com centelhador estático, enquanto as topologias SSTC e DRSSTC serão
+bobinas com centelhador rotativo, enquanto as topologias SSTC e DRSSTC serão
 abordadas apenas na revisão bibliográfica. Nesse recorte, a validação se
 limitará aos modos de interesse do modelo RLC concentrado e não abrangerá a
 distribuição espacial no secundário nem a dinâmica não linear do
@@ -114,10 +115,10 @@ centelhador e das descargas.
 
 === Objetivo geral
 
-Projetar e construir uma bobina de Tesla com centelhador e avaliar a validade
-do modelo linear de circuitos RLC magneticamente acoplados, comparando as
-frequências naturais e o amortecimento obtidos por métodos analíticos,
-simulação e medição em ensaios de caracterização em baixa energia.
+Projetar e construir uma bobina de Tesla com centelhador rotativo e avaliar
+a validade do modelo linear de circuitos RLC magneticamente acoplados,
+comparando as frequências naturais e o amortecimento obtidos por métodos
+analíticos, simulação e medição em ensaios de caracterização em baixa energia.
 
 === Objetivos específicos
 
@@ -129,7 +130,7 @@ simulação e medição em ensaios de caracterização em baixa energia.
 + Comparar o dimensionamento analítico com as estimativas do JavaTC;
 + Simular o comportamento transitório do sistema acoplado em simulador de
   circuitos ou por integração numérica das equações;
-+ Construir um protótipo funcional de bobina de Tesla com centelhador;
++ Construir um protótipo funcional de bobina de Tesla com centelhador rotativo;
 + Medir as indutâncias, as capacitâncias e o coeficiente de acoplamento do
   protótipo;
 + Traçar a curva experimental de separação entre as frequências dos modos
@@ -139,8 +140,8 @@ simulação e medição em ensaios de caracterização em baixa energia.
   (_ring-down_), bem como os efeitos do terminal capacitivo e do ponto de
   descarga (_breakout_) na frequência de ressonância e no amortecimento;
 + Caracterizar, de forma complementar, o desempenho de descarga do protótipo
-  pelo registro do comprimento das descargas e da taxa de repetição do
-  centelhador;
+  pelo registro do comprimento das descargas e da taxa de disparos do
+  centelhador rotativo;
 + Quantificar as diferenças relativas entre os resultados analíticos, simulados
   e medidos e elaborar o orçamento de incerteza das medições conforme o Guia
   para a Expressão da Incerteza de Medição (GUM).
@@ -213,8 +214,8 @@ oscilatória nessa malha é o mecanismo de excitação descrito por
 ligações correspondentes às etapas de carga e de condução.
 
 #figura-prevista(
-  [Circuito de princípio da SGTC nas etapas de carga do capacitor e condução do centelhador],
-  [Esquema em dois painéis: fonte de alta tensão, capacitor primário, centelhador, enrolamentos acoplados, terminal capacitivo e referência de terra; destacar o caminho de corrente em cada etapa.],
+  [Circuito de princípio da SGTC com centelhador rotativo nas etapas de carga e condução],
+  [Esquema em dois painéis: fonte de alta tensão, capacitor primário, centelhador rotativo, enrolamentos acoplados, terminal capacitivo e referência de terra; destacar o caminho de corrente em cada etapa.],
 ) <fig-circuito-sgtc>
 
 Durante a condução, a energia oscila entre os campos elétricos e magnéticos dos
@@ -238,13 +239,13 @@ pode, assim, ocorrer depois do primeiro mínimo @burnett-quenching. Quando o
 centelhador volta a permanecer aberto, a fonte retoma a carga do capacitor
 primário, permitindo outro disparo.
 
-No centelhador estático, a taxa de repetição depende da tensão aplicada, da
-capacitância primária e das condições de ruptura do ar. Essa taxa descreve a
-repetição do ciclo de carga e disparo, enquanto cada disparo inicia um
-transitório com vários ciclos de alta frequência. Portanto, a taxa de disparos,
-as frequências das oscilações e a frequência da alimentação são grandezas
-distintas. Por isso, observar a repetição das descargas não basta para determinar
-as frequências naturais ou o amortecimento dos circuitos.
+No centelhador rotativo adotado neste trabalho, a passagem dos eletrodos
+móveis pelos fixos cria oportunidades de disparo. Cada aproximação permite
+um disparo se a tensão entre os eletrodos for suficiente para provocar a
+ruptura do ar @burnett-rotary. A taxa de aproximação dos eletrodos é, portanto,
+distinta da taxa de disparos efetivamente observados. Cada disparo inicia um
+transitório com vários ciclos de alta frequência, de modo que a taxa de
+disparos não determina as frequências naturais nem o amortecimento dos circuitos.
 
 == Comparação entre SGTC, SSTC e DRSSTC
 
@@ -320,7 +321,7 @@ comparação, a relação entre comprimento de descarga e alimentação dependeu
 da duração e da repetição dos pulsos. Os resultados se aplicam às condições
 ensaiadas, sem estabelecer uma vantagem fixa de uma topologia. Neste trabalho,
 essa comparação fica restrita à revisão bibliográfica, pois a construção será
-limitada à SGTC.
+limitada à SGTC com centelhador rotativo.
 
 == Ressonância, sintonia e acoplamento magnético
 
@@ -686,7 +687,7 @@ experimental de uma SGTC. A avaliação do modelo linear será realizada em baix
 energia, sem descargas no secundário, mediante comparação entre previsões e
 medições de frequência e amortecimento. Essa separação das condições de ensaio
 permitirá avaliar o modelo sem incluir a dinâmica não linear das descargas.
-A operação com centelhador e descargas constituirá, por sua vez, uma etapa
+A operação com o centelhador rotativo e com descargas constituirá uma etapa
 distinta, destinada à demonstração funcional e ao registro complementar do
 desempenho.
 Essa sequência de ensaios tem precedente no relato de
@@ -723,7 +724,7 @@ $Q_s$ será determinado com a malha primária aberta, separadamente dos fatores
 dos modos acoplados definidos na @eq-q-modal.
 
 Nos ensaios de baixa energia, a fonte de alta tensão permanecerá fisicamente
-desconectada. Para identificar os modos acoplados, o centelhador será
+desconectada. Para identificar os modos acoplados, o centelhador rotativo será
 substituído por uma ligação condutora que mantenha a malha primária fechada.
 Nesses ensaios, será adotada uma configuração de referência com altura e
 tomada do primário, terminal capacitivo e presença ou ausência do ponto de
@@ -832,10 +833,11 @@ será registrada como limitação da identificação.
 
 == Demonstração funcional e caracterização complementar das descargas
 
-A montagem final será operada com o centelhador para demonstrar o funcionamento
-e registrar as descargas, respeitando as condições autorizadas de alimentação
-e duração. Nessa etapa, o comprimento será estimado por imagens com escala e
-geometria de câmera documentadas, sem exposição de pessoas à região energizada.
+A montagem final será operada com o centelhador rotativo para demonstrar o
+funcionamento e registrar as descargas, respeitando as condições autorizadas
+de alimentação e duração. Nessa etapa, o comprimento será estimado por imagens
+com escala e geometria de câmera documentadas, sem exposição de pessoas à
+região energizada.
 Para interpretar essas estimativas, serão explicitados o critério de
 comprimento, as limitações de perspectiva e a distinção entre descargas livres
 e até um alvo condutor. Além dos eventos de maior extensão, os registros
@@ -844,9 +846,9 @@ desempenho nas condições documentadas.
 
 A taxa média de disparos será estimada por contagem óptica em intervalo
 conhecido, após verificar a resolução temporal e a ausência de contagens
-duplicadas ou eventos perdidos. Como essa contagem descreve a repetição dos
-disparos, seu resultado será diferenciado das frequências de oscilação dos
-circuitos. Já a meta de aproximadamente 1 m será avaliada como desempenho
+duplicadas ou eventos perdidos. A taxa assim obtida será distinguida da taxa
+de aproximação dos eletrodos e das frequências de oscilação dos circuitos.
+A meta de aproximadamente 1 m será avaliada como desempenho
 complementar, sem integrar a validação linear nem justificar operação fora
 dos limites liberados. Caso não seja possível demonstrar o funcionamento,
 essa limitação será registrada na avaliação do atendimento dos objetivos.
@@ -971,7 +973,7 @@ ensaiadas em baixa energia, sem extensão automática à operação com descarga
 
 == Dimensionamento do primário e faixa de sintonia
 
-== Capacitor primário e centelhador estático
+== Capacitor primário e centelhador rotativo
 
 == Dimensionamento no JavaTC
 
@@ -982,6 +984,10 @@ ensaiadas em baixa energia, sem extensão automática à operação com descarga
 == Proteções, estrutura e aterramento de radiofrequência
 
 == Montagem final conforme construída e alterações de projeto
+
+O projeto inicial previa um centelhador estático. Na configuração adotada
+para o protótipo, o chaveamento do circuito primário passou a ser realizado
+por um centelhador rotativo.
 
 = Resultados e discussão
 
