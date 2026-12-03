@@ -31,11 +31,7 @@
 
 Este trabalho aborda o projeto e a construção de uma bobina de Tesla com
 centelhador e a validação experimental de seu modelo de circuitos ressonantes
-acoplados. Para avaliar o modelo, serão realizados ensaios de caracterização
-em baixa energia, sem descargas no secundário, nos quais serão comparados os
-valores previstos e medidos das frequências naturais e do amortecimento.
-Em uma etapa distinta, o protótipo será operado com acionamento pelo centelhador
-e produção de descargas elétricas no secundário.
+acoplados, com foco nas frequências naturais e no amortecimento.
 
 == Contextualização e aplicações
 
@@ -107,15 +103,6 @@ Tesla com centelhador, em ensaios de caracterização em baixa energia, sem
 descargas no secundário, considerando a variação do acoplamento, as
 configurações do terminal capacitivo e as incertezas associadas às medições?
 
-Para responder a essa questão, os resultados analíticos, simulados e medidos
-serão comparados para as mesmas grandezas. A comparação entre a solução
-analítica e a integração numérica servirá à verificação da implementação,
-enquanto a comparação com as medições será destinada à validação do modelo.
-Nessa análise, serão distinguidas as previsões nominais, definidas antes
-da coleta, das previsões atualizadas com parâmetros medidos e daquelas obtidas
-com parâmetros ajustados às respostas experimentais. A reprodução dos dados
-usados para identificar parâmetros não será considerada validação independente.
-
 == Objetivos
 
 Para investigar o problema proposto, será construído um protótipo de duas
@@ -139,8 +126,7 @@ simulação e medição em ensaios de caracterização em baixa energia.
 + Implementar o modelo matemático de circuitos RLC magneticamente acoplados,
   com indutância mútua, perdas e a energia inicial do capacitor primário;
 + Dimensionar o protótipo por métodos analíticos convencionais;
-+ Comparar o dimensionamento analítico com as estimativas das ferramentas
-  WinTesla e JavaTC;
++ Comparar o dimensionamento analítico com as estimativas do JavaTC;
 + Simular o comportamento transitório do sistema acoplado em simulador de
   circuitos ou por integração numérica das equações;
 + Construir um protótipo funcional de bobina de Tesla com centelhador;
@@ -159,67 +145,25 @@ simulação e medição em ensaios de caracterização em baixa energia.
   e medidos e elaborar o orçamento de incerteza das medições conforme o Guia
   para a Expressão da Incerteza de Medição (GUM).
 
-Nos ensaios de caracterização em baixa energia, a fonte de alta tensão
-permanecerá desconectada. Para analisar os modos acoplados, o centelhador será
-substituído, no circuito de ensaio, por uma ligação condutora que representa
-seu estado de condução e mantém a malha primária fechada. Já no _ring-down_ do
-secundário, essa malha permanecerá aberta, considerando-se o carregamento
-residual da medição. Assim, o fator de qualidade do secundário será avaliado
-separadamente dos fatores de qualidade dos modos acoplados.
-
-Na etapa de operação com descargas, o centelhador realizará o chaveamento do
-circuito primário, e serão registrados o comprimento das descargas no secundário
-e a taxa de repetição do centelhador. Essa avaliação funcional será distinta
-da validação do modelo linear e terá como meta prática complementar a obtenção
-de descargas de aproximadamente 1 m. Esse comprimento não será usado como
-critério de validade do modelo nem apresentado como desempenho garantido.
-
-Os ensaios dependerão de autorização e de supervisão, e seguirão os
-procedimentos do laboratório e as medidas de controle de risco previstas na
-Norma Regulamentadora nº 10 (NR-10) @nr10-2019.
-
 == Justificativa e contribuição esperada
 
 A motivação formativa da pesquisa é aplicar conhecimentos de circuitos
 elétricos, eletromagnetismo, altas tensões e medidas elétricas à construção e à
-avaliação do protótipo. Nessa abordagem, o dimensionamento dos componentes será
-relacionado à modelagem e à análise dos transitórios. Ao longo da caracterização
-dos parâmetros e do planejamento das medições, serão registradas as decisões
-técnicas e as limitações encontradas. O protótipo e a documentação também poderão
-subsidiar futuras atividades didáticas, condicionadas aos requisitos de
-segurança e de uso dos laboratórios.
+avaliação do protótipo. O protótipo e a documentação também poderão subsidiar
+futuras atividades didáticas, condicionadas aos requisitos de segurança e de
+uso dos laboratórios.
 
-A relação entre modelagem e caracterização experimental aparece no trabalho de
-#cite(<denicolai2001>, form: "prose"), que descreve o projeto de uma bobina de
-Tesla e o ajuste de parâmetros para reproduzir suas respostas transitórias.
-Quanto aos limites dessa representação, #cite(<craven2014>, form: "prose")
-investiga modelos do secundário, modos superiores e fator de qualidade,
-considerando os efeitos do terminal e do carregamento da medição. Já o relato
-técnico de #cite(<queiroz2006>, form: "prose") apresenta uma sequência de
-ensaios em que a sintonia e a observação dos transitórios em baixa potência
-antecedem a operação com descargas. A comparação entre métodos e a medição do
-fator de qualidade nesses estudos orientam a estratégia experimental da
-pesquisa, que também separa a caracterização em baixa energia da avaliação
-funcional com descargas.
+#cite(<denicolai2001>, form: "prose") descreve o projeto de uma bobina de Tesla
+e o ajuste de parâmetros para reproduzir suas respostas transitórias. Os
+limites da representação do secundário são discutidos por
+#cite(<craven2014>, form: "prose"), que investiga os modos superiores e o fator
+de qualidade, considerando os efeitos do terminal e do carregamento da medição.
 
-A partir dessas referências, a contribuição esperada tem caráter aplicado:
-avaliar uma mesma SGTC de forma integrada e rastreável, relacionando o
-dimensionamento à montagem final, aos
-parâmetros medidos e às respostas do sistema. Essa avaliação reunirá a curva de
-separação entre as frequências modais em função do acoplamento, a caracterização
-do decaimento livre do secundário e a comparação de configurações do terminal
-capacitivo e do ponto de descarga. Para permitir a reexecução das comparações,
-os dados brutos, as entradas computacionais e os procedimentos de análise serão
-preservados. Esse registro também permitirá distinguir o desempenho das
-previsões nominais daquele obtido após atualização ou ajuste de parâmetros.
-
-Conforme o GUM, um resultado de medição é uma estimativa que deve ser
-acompanhada de sua incerteza, e correlações relevantes entre grandezas de entrada
-devem ser consideradas nessa avaliação @jcgm100-2008. As diferenças relativas
-entre previsões e medições serão, portanto, discutidas considerando o orçamento
-de incerteza e as condições de ensaio. Com isso, a análise buscará identificar
-a adequação e os limites do modelo nas configurações investigadas, inclusive
-diante de resultados incompatíveis ou inconclusivos.
+A contribuição esperada é documentar a adequação e os limites do modelo
+linear para um mesmo protótipo, relacionando o dimensionamento e as
+características da montagem às respostas medidas. A avaliação abrange a
+separação entre as frequências modais em função do acoplamento, o decaimento
+livre do secundário e os efeitos do terminal capacitivo e do ponto de descarga.
 
 = Fundamentação teórica
 
@@ -553,9 +497,10 @@ $ <eq-parametros-decaimento>
 As condições iniciais determinam $A_0$ e $phi$. A taxa $alpha$ descreve o
 decaimento da amplitude, $omega_0$ é a frequência angular natural não
 amortecida e $omega_d$ é a frequência angular amortecida. A condição
-$alpha < omega_0$ caracteriza o regime subamortecido. Definindo o fator de
-qualidade do RLC série como a razão entre a reatância indutiva na ressonância
-e a resistência total #cite(<terman1943>, supplement: [p. 135-136, 139]),
+$alpha < omega_0$ caracteriza o regime subamortecido. O fator de qualidade do
+RLC série é a razão entre a reatância indutiva na ressonância e a resistência
+total #cite(<terman1943>, supplement: [p. 135-136, 139]). Com a definição de
+$alpha$ da @eq-parametros-decaimento, tem-se que:
 
 $ Q = (omega_0 L) / R = omega_0 / (2 alpha). $ <eq-q-amortecimento>
 
@@ -744,12 +689,15 @@ permitirá avaliar o modelo sem incluir a dinâmica não linear das descargas.
 A operação com centelhador e descargas constituirá, por sua vez, uma etapa
 distinta, destinada à demonstração funcional e ao registro complementar do
 desempenho.
+Essa sequência de ensaios tem precedente no relato de
+#cite(<queiroz2006>, form: "prose"), em que a sintonia e a observação dos
+transitórios em baixa potência antecedem a operação com descargas.
 
 == Estratégia e etapas da pesquisa
 
 O estudo terá caráter experimental e quantitativo. O dimensionamento analítico
-será comparado com as estimativas do JavaTC e do WinTesla para a mesma
-geometria, respeitando as definições dos parâmetros de cada ferramenta.
+será comparado com as estimativas do JavaTC para a mesma geometria,
+respeitando as definições dos parâmetros da ferramenta.
 Antes da comparação com as medições, a implementação numérica será verificada
 pela solução analítica e pelos casos desacoplado e sem perdas. Com isso,
 eventuais diferenças decorrentes da implementação poderão ser examinadas
@@ -1025,7 +973,7 @@ ensaiadas em baixa energia, sem extensão automática à operação com descarga
 
 == Capacitor primário e centelhador estático
 
-== Dimensionamento no JavaTC e WinTesla
+== Dimensionamento no JavaTC
 
 == Consolidação dos parâmetros e previsões nominais
 
@@ -1039,7 +987,7 @@ ensaiadas em baixa energia, sem extensão automática à operação com descarga
 
 == Parâmetros previstos, construídos e medidos
 
-== Comparação do dimensionamento analítico com JavaTC e WinTesla
+== Comparação do dimensionamento analítico com JavaTC
 
 == Comparação das frequências analíticas, simuladas e medidas
 
