@@ -58,9 +58,12 @@
     }
 
     #v(1fr)
-    #strong(upper(titulo))#if subtitulo != none [:]
-    
-    #if subtitulo != none { text(subtitulo) }
+    #[
+      #set par(justify: false)
+      #strong(upper(titulo))#if subtitulo != none [:]
+
+      #if subtitulo != none { text(subtitulo) }
+    ]
     #v(1fr)
   ]
   

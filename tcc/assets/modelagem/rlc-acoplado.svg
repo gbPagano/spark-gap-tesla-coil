@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 268" role="img" aria-labelledby="title description">
+  <title id="title">Circuito equivalente de dois RLC em série acoplados</title>
+  <desc id="description">Malhas primária e secundária fechadas, sem fonte. As correntes entram pelos terminais pontuados dos indutores e pelas placas positivas dos capacitores.</desc>
+  <g fill="none" stroke="#20252b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M53 144 V62 H165 M223 62 H279 V103
+             a12 12 0 0 1 0 24 a12 12 0 0 1 0 24
+             a12 12 0 0 1 0 24 a12 12 0 0 1 0 24
+             V232 H53 V162 M39 144 H67 M39 162 H67"/>
+    <path d="M647 144 V62 H535 M477 62 H421 V103
+             a12 12 0 0 0 0 24 a12 12 0 0 0 0 24
+             a12 12 0 0 0 0 24 a12 12 0 0 0 0 24
+             V232 H647 V162 M633 144 H661 M633 162 H661"/>
+    <rect x="165" y="53" width="58" height="18"/>
+    <rect x="477" y="53" width="58" height="18"/>
+    <path d="M82 62 H128 M119 56 L128 62 L119 68
+             M618 62 H572 M581 56 L572 62 L581 68"/>
+    <path d="M298 152 H402" stroke="#526273" stroke-dasharray="4 6"/>
+  </g>
+  <g fill="#20252b">
+    <circle cx="266" cy="99" r="4"/>
+    <circle cx="434" cy="99" r="4"/>
+  </g>
+  <g fill="#20252b" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle">
+    <text x="194" y="41">R<tspan baseline-shift="sub" font-size="12">p</tspan></text>
+    <text x="506" y="41">R<tspan baseline-shift="sub" font-size="12">s</tspan></text>
+    <text x="105" y="44">i<tspan baseline-shift="sub" font-size="12">p</tspan></text>
+    <text x="595" y="44">i<tspan baseline-shift="sub" font-size="12">s</tspan></text>
+    <text x="246" y="158">L<tspan baseline-shift="sub" font-size="12">p</tspan></text>
+    <text x="454" y="158">L<tspan baseline-shift="sub" font-size="12">s</tspan></text>
+    <text x="350" y="140">M</text>
+    <text x="106" y="158">C<tspan baseline-shift="sub" font-size="12">p</tspan></text>
+    <text x="594" y="158">C<tspan baseline-shift="sub" font-size="12">s</tspan></text>
+    <text x="83" y="140">−</text>
+    <text x="83" y="179">+</text>
+    <text x="617" y="140">−</text>
+    <text x="617" y="179">+</text>
+    <text x="165" y="256">Malha primária</text>
+    <text x="535" y="256">Malha secundária</text>
+  </g>
+</svg>

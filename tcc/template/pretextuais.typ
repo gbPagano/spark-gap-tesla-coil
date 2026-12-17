@@ -33,44 +33,53 @@
 // ---- B1. Ficha catalográfica ----------------------------------------------
 // §4.2.1.1.2: no VERSO da folha de rosto (em formato eletrônico, imediatamente
 // após a página de rosto). §5.3: NÃO pode ser contada nem numerada.
-// O layout segue o MODELO do template oficial da Biblioteca UFU: a linha
-// padrão do sistema, o QUADRO com os dados de catalogação e os créditos dos
-// bibliotecários. Os dados oficiais são gerados automaticamente no Portal do
-// Aluno (ver `ficha-nota` no main.typ); até lá, use um texto provisório.
+// A ficha oficial entra em página inteira. Quando passada como conteúdo
+// em vez de um caminho de arquivo, usa o quadro do modelo da Biblioteca UFU.
 #let ficha-catalografica(ficha, nota: none) = {
   // `weak: true` porque a folha de rosto já termina em quebra de página: sem
   // isto seria criada uma página fantasma entre ela e a ficha (validado).
   pagebreak(weak: true)
-  block(
-    width: 100%,
-    inset: (left: 0.5cm, right: 0.5cm),
-    {
-      // Fonte menor e uniforme (10 pt) e espaço simples — §5.1 e §5.2.
-      set par(
-        leading: 1.15em - 0.693em,
-        spacing: 1.15em - 0.693em,
-        first-line-indent: 0em,
-        justify: false,
-      )
-      set text(size: 10pt)
-      align(center)[
-        Ficha Catalográfica Online do Sistema de Bibliotecas da UFU \
-        com dados informados pelo(a) próprio(a) autor(a).
-      ]
-      v(0.6em)
-      block(width: 100%, stroke: 0.6pt, inset: 8pt, ficha)
-      v(0.6em)
-      align(center)[
-        Bibliotecários responsáveis pela estrutura de acordo com o AACR2: \
-        Gizele Cristine Nunes do Couto - CRB6/2091 \
-        Nelson Marcos Ferreira - CRB6/3074
-      ]
-      if nota != none {
-        v(1.2em)
-        nota
-      }
-    },
-  )
+  if type(ficha) == str {
+    // O SVG de página inteira mantém o layout oficial na exportação em PDF/A.
+    // Compensa as margens superior e esquerda para começar no canto da folha.
+    place(
+      top + left,
+      dx: -3cm,
+      dy: -3cm,
+      image(ficha, width: 21cm, height: 29.7cm),
+    )
+  } else {
+    block(
+      width: 100%,
+      inset: (left: 0.5cm, right: 0.5cm),
+      {
+        // Fonte menor e uniforme (10 pt) e espaço simples — §5.1 e §5.2.
+        set par(
+          leading: 1.15em - 0.693em,
+          spacing: 1.15em - 0.693em,
+          first-line-indent: 0em,
+          justify: false,
+        )
+        set text(size: 10pt)
+        align(center)[
+          Ficha Catalográfica Online do Sistema de Bibliotecas da UFU \
+          com dados informados pelo(a) próprio(a) autor(a).
+        ]
+        v(0.6em)
+        block(width: 100%, stroke: 0.6pt, inset: 8pt, ficha)
+        v(0.6em)
+        align(center)[
+          Bibliotecários responsáveis pela estrutura de acordo com o AACR2: \
+          Gizele Cristine Nunes do Couto - CRB6/2091 \
+          Nelson Marcos Ferreira - CRB6/3074
+        ]
+        if nota != none {
+          v(1.2em)
+          nota
+        }
+      },
+    )
+  }
   // Devolve uma página ao contador: a ficha não é contada, então a folha
   // seguinte retoma a numeração como se ela não existisse.
   context counter(page).update(counter(page).get().first() - 1)

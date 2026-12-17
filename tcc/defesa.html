@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131217">
+  <title>Defesa de TCC | Guilherme Borges Pagano</title>
+  <link rel="stylesheet" href="defesa.css">
+  <script src="defesa-labs.js" defer></script>
+  <script src="defesa.js" defer></script>
+</head>
+<body>
+  <template id="institutional-signatures">
+    <div class="institutional-signatures">
+      <img src="assets/identidade/ufu-horizontal.png" data-negative-src="assets/identidade/ufu-horizontal-negativa.png" alt="UFU: Universidade Federal de Uberlândia">
+      <img src="assets/identidade/feelt-tipografica.png" data-negative-src="assets/identidade/feelt-tipografica-negativa.png" alt="FEELT: Faculdade de Engenharia Elétrica">
+    </div>
+  </template>
+  <div class="presentation" id="presentation">
+    <main class="stage" id="slides" tabindex="-1" aria-label="Slides da defesa">
+      <section class="slide slide--dark cover" aria-labelledby="titulo-01">
+        <figure class="cover-photo">
+          <img src="assets/fotos/descarga-operacao-04.jpg" alt="Protótipo em operação, com uma descarga luminosa partindo do terminal">
+          <figcaption>Registro de operação · acervo do autor</figcaption>
+        </figure>
+        <div class="cover-copy">
+          <p class="eyebrow reveal">UFU · Engenharia Elétrica · Defesa de TCC</p>
+          <div class="reveal" style="--delay: 80ms">
+            <h1 id="titulo-01">
+              <span class="cover-intro">Projeto e validação experimental de uma</span>
+              <span class="cover-title">bobina de Tesla</span>
+              <span class="cover-subtitle">com centelhador baseada em circuitos ressonantes acoplados</span>
+            </h1>
+          </div>
+          <div class="cover-credit reveal" style="--delay: 150ms">
+            <p><strong>Guilherme Borges Pagano</strong></p>
+            <p>Orientação: Prof. Luiz Carlos Gomes de Freitas</p>
+            <p class="credit-place">Uberlândia · 2026</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" id="agenda" aria-labelledby="titulo-sumario">
+        <header class="slide-header">
+          <h2 id="titulo-sumario">Sumário</h2>
+        </header>
+        <ol class="agenda-grid">
+          <li class="reveal">
+            <a class="agenda-item" href="#03">
+              <span class="agenda-num" aria-hidden="true">01</span>
+              <h3>Objetivos e visão geral</h3>
+              <p>Escopo da pesquisa, conceito da bobina de Tesla e subsistemas do protótipo.</p>
+            </a>
+          </li>
+          <li class="reveal" style="--delay: 55ms">
+            <a class="agenda-item" href="#06">
+              <span class="agenda-num" aria-hidden="true">02</span>
+              <h3>Construção do protótipo</h3>
+              <p>Secundário, toroide, banco capacitivo, primário e fonte de alta tensão.</p>
+            </a>
+          </li>
+          <li class="reveal" style="--delay: 110ms">
+            <a class="agenda-item" href="#11">
+              <span class="agenda-num" aria-hidden="true">03</span>
+              <h3>Princípio de funcionamento</h3>
+              <p>Centelhador rotativo, oscilação LC primária e ressonância acoplada.</p>
+            </a>
+          </li>
+          <li class="reveal" style="--delay: 165ms">
+            <a class="agenda-item" href="#14">
+              <span class="agenda-num" aria-hidden="true">04</span>
+              <h3>Caracterização em bancada</h3>
+              <p>Ressonância no osciloscópio, efeito do terminal e influência da sonda.</p>
+            </a>
+          </li>
+          <li class="reveal" style="--delay: 220ms">
+            <a class="agenda-item" href="#17">
+              <span class="agenda-num" aria-hidden="true">05</span>
+              <h3>Operação em alta tensão</h3>
+              <p>Registro acústico de disparos e descargas contra o alvo.</p>
+            </a>
+          </li>
+          <li class="reveal" style="--delay: 275ms">
+            <a class="agenda-item" href="#19">
+              <span class="agenda-num" aria-hidden="true">06</span>
+              <h3>Melhorias e conclusões</h3>
+              <p>Próximo protótipo, balanço dos objetivos e síntese final.</p>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="slide" aria-labelledby="titulo-objetivos">
+        <header class="slide-header">
+          <h2 id="titulo-objetivos">Objetivos do trabalho</h2>
+        </header>
+        <div class="objectives">
+          <div class="objective-lead reveal">
+            <p class="panel-tag">Objetivo geral</p>
+            <p>Avaliar até que ponto o modelo de circuitos ressonantes acoplados prevê as frequências do protótipo em baixa energia. Investigar como o centelhador rotativo influencia os disparos, a recarga do capacitor e as descargas.</p>
+          </div>
+          <dl class="lesson-list lesson-list--numbered">
+            <div class="reveal" style="--delay: 70ms">
+              <dt>Projetar e construir</dt>
+              <dd>Dimensionar, modelar e montar uma bobina de Tesla com centelhador rotativo.</dd>
+            </div>
+            <div class="reveal" style="--delay: 130ms">
+              <dt>Caracterizar em bancada</dt>
+              <dd>Medir a ressonância, o acoplamento e o decaimento, e comparar as leituras com as previsões.</dd>
+            </div>
+            <div class="reveal" style="--delay: 190ms">
+              <dt>Caracterizar em operação</dt>
+              <dd>Registrar a cadência de disparos e o desempenho das descargas.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="slide" aria-labelledby="titulo-definicao">
+        <header class="slide-header">
+          <h2 id="titulo-definicao">O que é uma bobina de Tesla?</h2>
+        </header>
+        <div class="split split--definition">
+          <figure class="photo photo--schematic reveal">
+            <img src="images.jpg" alt="Esquema conceitual de uma bobina de Tesla: fonte e transformador de alta tensão carregam o capacitor; o centelhador fecha a malha primária, acoplada ao secundário com toroide no topo">
+            <figcaption>Esquema conceitual fornecido para a apresentação</figcaption>
+          </figure>
+          <figure class="photo photo--portrait reveal">
+            <img src="assets/fotos/montagem-2.jpg" alt="Bobina de Tesla com enrolamento secundário vertical, primário na base e terminal metálico no topo">
+            <figcaption>Protótipo construído neste trabalho</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide" id="prototype-overview" aria-labelledby="titulo-02">
+        <header class="slide-header">
+          <h2 id="titulo-02">O que foi construído?</h2>
+        </header>
+        <div class="split split--prototype">
+          <figure class="prototype-photo">
+            <div class="prototype-picture">
+              <img src="assets/fotos/montagem-3.jpg" alt="Protótipo completo, com seis marcadores identificando os componentes do topo à base">
+              <span class="marker reveal" data-part="1" style="--x: 38%; --y: 11%" aria-hidden="true">1</span>
+              <span class="marker reveal" data-part="2" style="--x: 38%; --y: 34%; --delay: 50ms" aria-hidden="true">2</span>
+              <span class="marker reveal" data-part="3" style="--x: 57%; --y: 53%; --delay: 100ms" aria-hidden="true">3</span>
+              <span class="marker reveal" data-part="4" style="--x: 41%; --y: 65%; --delay: 150ms" aria-hidden="true">4</span>
+              <span class="marker reveal" data-part="5" style="--x: 40%; --y: 75%; --delay: 200ms" aria-hidden="true">5</span>
+              <span class="marker reveal" data-part="6" style="--x: 44%; --y: 89%; --delay: 250ms" aria-hidden="true">6</span>
+            </div>
+          </figure>
+          <div class="explain explain--prototype">
+            <ol class="parts parts--detailed">
+              <li><button type="button" data-part="1" aria-pressed="false"><span><strong>Toroide</strong><small>Terminal capacitivo no topo.</small></span></button></li>
+              <li><button type="button" data-part="2" aria-pressed="false"><span><strong>Enrolamento secundário</strong><small>Responde à excitação do primário.</small></span></button></li>
+              <li><button type="button" data-part="3" aria-pressed="false"><span><strong>Espiral do primário</strong><small>Transfere energia pelo campo magnético.</small></span></button></li>
+              <li><button type="button" data-part="4" aria-pressed="false"><span><strong>Banco capacitivo (MMC)</strong><small>Armazena energia para a oscilação primária.</small></span></button></li>
+              <li><button type="button" data-part="5" aria-pressed="false"><span><strong>Centelhador rotativo</strong><small>Chaveia a descarga do banco no primário.</small></span></button></li>
+              <li><button type="button" data-part="6" aria-pressed="false"><span><strong>Fonte primária de alta tensão</strong><small>Dois transformadores de micro-ondas na base.</small></span></button></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" aria-labelledby="titulo-03">
+        <header class="slide-header">
+          <h2 id="titulo-03">Um enrolador para o secundário</h2>
+        </header>
+        <div class="split split--winding">
+          <figure class="photo photo--cover reveal">
+            <img src="assets/fotos/enrolador-secundario.jpg" alt="Enrolador com motor, apoios do tubo e carretel de cobre">
+            <figcaption>Enrolador motorizado com guia manual do fio</figcaption>
+          </figure>
+          <figure class="photo photo--cover reveal" style="--delay: 100ms">
+            <img src="assets/fotos/secundario.jpg" alt="Enrolamento de cobre concluído sobre o tubo">
+            <figcaption>Secundário pronto</figcaption>
+          </figure>
+        </div>
+        <footer class="slide-footer footer--takeaway"><strong>≈ 1.100 voltas comandadas</strong><span>Registro da telemetria do motor</span></footer>
+      </section>
+
+      <section class="slide" id="toroid-fabrication" aria-labelledby="titulo-toroide">
+        <header class="slide-header">
+          <h2 id="titulo-toroide">Como o toroide foi construído?</h2>
+        </header>
+        <div class="split split--toroid">
+          <figure class="photo reveal">
+            <img src="assets/fotos/toroide-1.jpg" alt="Anel de duto corrugado de alumínio com peça central metálica sobre a bancada">
+            <figcaption>Duto corrugado conformado em anel e peça central</figcaption>
+          </figure>
+          <figure class="photo reveal" style="--delay: 90ms">
+            <img src="assets/fotos/toroide-2.jpg" alt="Toroide visto obliquamente, com a junção do duto e a fixação central visíveis">
+            <figcaption>Junção do duto e fixação no centro do terminal</figcaption>
+          </figure>
+        </div>
+        <footer class="slide-footer">Geometria nominal: Ø externo de 500 mm · seção de 100 mm · peça central de 300 mm</footer>
+      </section>
+
+      <section class="slide" aria-labelledby="titulo-04">
+        <header class="slide-header">
+          <h2 id="titulo-04">Das placas ao conjunto montado</h2>
+        </header>
+        <div class="triptych">
+          <figure class="photo photo--cover reveal">
+            <img src="assets/fotos/fabricacao-placas-mmc.jpg" alt="Placas de cobre durante a fabricação">
+            <figcaption><b>01</b> Fabricação das placas</figcaption>
+          </figure>
+          <figure class="photo photo--cover reveal" style="--delay: 85ms">
+            <img src="assets/fotos/mmc-montado.jpg" alt="Cinco placas com os capacitores instalados">
+            <figcaption><b>02</b> Banco capacitivo montado</figcaption>
+          </figure>
+          <figure class="photo photo--cover reveal" style="--delay: 170ms">
+            <img src="assets/fotos/montagem-1.jpg" alt="Estrutura com compartimentos sobrepostos sob os enrolamentos">
+            <figcaption><b>03</b> Protótipo integrado</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide" id="primary-fabrication" aria-labelledby="titulo-construcao-primario">
+        <header class="slide-header">
+          <h2 id="titulo-construcao-primario">Como o primário foi construído?</h2>
+        </header>
+        <div class="split split--supply">
+          <figure class="photo reveal">
+            <img src="assets/fotos/espiral-e-tomada.jpg" alt="Espiral plana de tubo de cobre montada em suportes brancos, com tomada de sintonia e anel de guarda externo">
+            <figcaption>Primário fabricado · espiral, apoios e tomada de sintonia</figcaption>
+          </figure>
+          <dl class="lesson-list">
+            <div class="reveal" style="--delay: 60ms">
+              <dt>Espiral plana de cobre</dt>
+              <dd>Tubo de 6,35 mm (¼ de polegada), com cerca de 9 m bobinados na espiral.</dd>
+            </div>
+            <div class="reveal" style="--delay: 120ms">
+              <dt>Suportes para posicionar as espiras</dt>
+              <dd>Os apoios mantêm o tubo ao redor do secundário. O vão nominal entre espiras é de 6,35 mm.</dd>
+            </div>
+            <div class="reveal" style="--delay: 180ms">
+              <dt>Tomada móvel para a sintonia</dt>
+              <dd>A conexão em uma espira seleciona o trecho ativo sem cortar o tubo; o restante fica como margem de sintonia.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="slide" id="primary-supply" aria-labelledby="titulo-fonte-primaria">
+        <header class="slide-header">
+          <h2 id="titulo-fonte-primaria">A fonte primária de alta tensão</h2>
+        </header>
+        <div class="split split--supply">
+          <figure class="photo reveal">
+            <img src="assets/fotos/fonte-primaria-detalhe.jpg" alt="Recorte da base do protótipo mostrando os dois transformadores de micro-ondas e os componentes de alimentação">
+            <figcaption>Detalhe da base · recorte da fotografia da montagem</figcaption>
+          </figure>
+          <dl class="lesson-list">
+            <div class="reveal" style="--delay: 60ms">
+              <dt>Dois transformadores de micro-ondas</dt>
+              <dd>O par de MOTs foi adotado como fonte de alta tensão para o estudo da recarga.</dd>
+            </div>
+            <div class="reveal" style="--delay: 120ms">
+              <dt>Recarga antes de cada disparo</dt>
+              <dd>A configuração de referência usa um dobrador de dois ramos. Seus capacitores não são o banco ressonante MMC.</dd>
+            </div>
+            <div class="reveal" style="--delay: 180ms">
+              <dt>Limite da caracterização</dt>
+              <dd>Os transformadores foram ensaiados individualmente. A saída em carga e o desempenho da fonte integrada não foram quantificados.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="slide slide--dark slide--lab" id="lab-sparkgap" aria-labelledby="titulo-centelhador-animado">
+        <header class="slide-header">
+          <h2 id="titulo-centelhador-animado">Como funciona o centelhador rotativo?</h2>
+        </header>
+        <div class="lab-layout">
+          <div class="split split--primary-lab">
+            <figure class="lab-stage">
+              <canvas class="lab-canvas" id="canvas-sparkgap" width="602" height="470" role="img" aria-label="Animação do centelhador rotativo com 8 eletrodos fixos e haste móvel central mostrando recarga do capacitor, ruptura simultânea em dois arcos no alinhamento e extinção ao afastar."></canvas>
+            </figure>
+            <figure class="photo photo--cover">
+              <img src="assets/fotos/centelhador-superior.jpg" alt="Vista superior do centelhador fabricado, com os eletrodos fixos e a haste móvel central">
+              <figcaption>Centelhador fabricado · a mesma geometria da animação</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide--dark slide--lab" id="lab-primary" aria-labelledby="titulo-primario">
+        <header class="slide-header">
+          <h2 id="titulo-primario">Como o circuito primário oscila?</h2>
+        </header>
+        <div class="lab-layout">
+          <div class="split split--primary-lab">
+            <figure class="lab-stage">
+              <canvas class="lab-canvas" id="canvas-primary" width="752" height="470" role="img" aria-label="Animação do circuito LC primário: as cargas e o campo elétrico no capacitor alternam com a corrente e o campo magnético na bobina, sem gráficos"></canvas>
+            </figure>
+            <figure class="photo photo--cover">
+              <img src="assets/fotos/espiral-e-tomada.jpg" alt="Bobina primária fabricada em espiral de tubo de cobre, com suportes e tomada de sintonia visíveis">
+              <figcaption>Bobina primária fabricada · espiral e tomada de sintonia</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide--dark" id="resonance-gif-slide" aria-labelledby="titulo-ressonancia">
+        <header class="slide-header">
+          <h2 id="titulo-ressonancia">Ressonância e campos magnéticos</h2>
+        </header>
+        <figure class="media">
+          <div class="media-frame">
+            <picture class="resonance-loop">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/videos/virtualbrain-ressonancia-gif-poster.jpg">
+              <img id="resonance-gif" src="assets/videos/virtualbrain-ressonancia-20s-38s.gif" alt="Animação em loop dos campos da bobina de Tesla durante a oscilação ressonante" aria-describedby="resonance-gif-caption">
+            </picture>
+            <img class="video-print-poster" src="assets/videos/virtualbrain-ressonancia-gif-poster.jpg" alt="Quadro dos campos do secundário na animação" hidden>
+          </div>
+          <figcaption id="resonance-gif-caption">Ressonância no secundário · animação automática em loop, sem áudio.</figcaption>
+        </figure>
+        <footer class="slide-footer">
+          <a href="https://www.youtube.com/watch?v=JI3VpKF8IF0&amp;t=730" target="_blank" rel="noopener">Fonte: VirtualBrain [ENG] (2021)</a>
+          <span>20–38 s do recorte · 12:10–12:28 do original · animação didática</span>
+        </footer>
+      </section>
+
+      <section class="slide slide--dark" aria-labelledby="titulo-05">
+        <header class="slide-header">
+          <h2 id="titulo-05">A ressonância no osciloscópio</h2>
+        </header>
+        <div class="scope-pair">
+          <figure class="photo photo--scope reveal">
+            <img src="assets/fotos/fora-da-ressonancia.jpg" alt="Fora da ressonância, a forma de onda tem amplitude visivelmente maior">
+            <figcaption>Fora da ressonância</figcaption>
+          </figure>
+          <figure class="photo photo--scope photo--highlight reveal" style="--delay: 100ms">
+            <img src="assets/fotos/ressonancia-204-khz.jpg" alt="Perto da ressonância, a forma de onda amarela fica próxima do mínimo de amplitude">
+            <figcaption>Perto do mínimo de tensão · 204 kHz</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide" aria-labelledby="titulo-06">
+        <header class="slide-header">
+          <h2 id="titulo-06">Quanto o terminal mudou a frequência?</h2>
+        </header>
+        <div class="frequency">
+          <p class="chart-key"><span class="key-bar"></span> Medido pela base <span class="key-tick"></span> Previsto pelo modelo</p>
+          <div class="reading">
+            <div class="reading-line"><h3>Sem terminal</h3><p><strong>371</strong> kHz</p></div>
+            <div class="track" style="--value: 92.75%; --prediction: 94.055%" aria-hidden="true"><span class="fill"></span><span class="prediction"></span></div>
+            <p class="comparison"><span>376,22 kHz previstos</span> <span class="delta-pill">Desvio nominal: +1,41%</span></p>
+          </div>
+          <div class="reading">
+            <div class="reading-line"><h3>Com terminal</h3><p><strong>204</strong> kHz</p></div>
+            <div class="track" style="--value: 51%; --prediction: 49.61%; --delay: 100ms" aria-hidden="true"><span class="fill"></span><span class="prediction"></span></div>
+            <p class="comparison"><span>198,44 kHz previstos</span> <span class="delta-pill">Desvio nominal: −2,72%</span></p>
+          </div>
+          <div class="scale-ticks" aria-hidden="true">
+            <span>0 kHz</span><span>100</span><span>200</span><span>300</span><span>400 kHz</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" aria-labelledby="titulo-07">
+        <header class="slide-header">
+          <h2 id="titulo-07">A sonda também fez diferença</h2>
+        </header>
+        <div class="split split--probe">
+          <div class="probe-readings">
+            <div class="metric-panel metric-panel--primary reveal">
+              <p>Mínimo de tensão na base</p>
+              <strong>204 <small>kHz</small></strong>
+            </div>
+            <div class="metric-panel reveal" style="--delay: 90ms">
+              <p>Sonda em contato no topo</p>
+              <strong>165 <small>kHz</small></strong>
+            </div>
+          </div>
+          <div class="explain">
+            <p>Com o terminal instalado, a sonda em contato acrescenta capacitância e altera o arranjo de medição.</p>
+            <p>A repetibilidade da varredura e o carregamento residual ficaram sem quantificação.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide slide--dark" aria-labelledby="titulo-10">
+        <header class="slide-header">
+          <h2 id="titulo-10">O que o áudio indicou?</h2>
+        </header>
+        <div class="cadence">
+          <p class="chart-key">Taxa exploratória de disparos por segundo</p>
+          <div class="cadence-row">
+            <h3>Ajuste de 50%</h3>
+            <div class="track" style="--value: 45.7143%" aria-hidden="true"><span class="fill"></span></div>
+            <strong>≈ 160</strong>
+          </div>
+          <div class="cadence-row">
+            <h3>Ajuste de 100%</h3>
+            <div class="track" style="--value: 100%; --delay: 100ms" aria-hidden="true"><span class="fill"></span></div>
+            <strong>≈ 350</strong>
+          </div>
+        </div>
+        <footer class="slide-footer footer--takeaway"><span>Hipótese de um disparo por janela ativa, sem contagem individual dos eventos.</span></footer>
+      </section>
+
+      <section class="slide slide--dark" aria-labelledby="titulo-11">
+        <header class="slide-header">
+          <h2 id="titulo-11">Descargas contra o alvo</h2>
+        </header>
+        <div class="split split--demo">
+          <figure class="media">
+            <div class="media-frame">
+              <img id="demo-photo" src="assets/fotos/descarga-escada-02.jpg" alt="Descarga luminosa entre o terminal da bobina e a escada metálica usada como alvo">
+              <video id="demo-video" poster="assets/fotos/descarga-escada-02.jpg" aria-label="Vídeo demonstrativo das descargas" preload="metadata" controls playsinline hidden></video>
+            </div>
+            <figcaption class="media-caption">
+              <span id="demo-label" role="status">Registro do ensaio · espaço para vídeo</span>
+              <button class="action-button" id="choose-video" type="button" hidden>Carregar vídeo local</button>
+              <input id="video-file" type="file" accept="video/*,.mp4,.webm" aria-label="Selecionar vídeo demonstrativo" hidden>
+            </figcaption>
+          </figure>
+          <dl class="distances">
+            <div class="metric-panel metric-panel--dark reveal"><dt>110 <small>cm</small></dt><dd>Alvo atingido repetidamente</dd></div>
+            <div class="metric-panel metric-panel--dark reveal" style="--delay: 90ms"><dt>115 <small>cm</small></dt><dd>Alvo atingido ocasionalmente</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="slide" aria-labelledby="titulo-melhorias">
+        <header class="slide-header">
+          <h2 id="titulo-melhorias">O que fazer diferente no próximo protótipo?</h2>
+        </header>
+        <div class="split split--lessons split--improvements">
+          <dl class="lesson-list lesson-list--numbered">
+            <div class="reveal" style="--delay: 60ms">
+              <dt>Preparar e documentar a bancada</dt>
+              <dd>Definir o retorno de RF, registrar a configuração montada, exportar as formas de onda e repetir as varreduras em baixa energia.</dd>
+            </div>
+            <div class="reveal" style="--delay: 120ms">
+              <dt>Medir disparos e alcance de forma comparável</dt>
+              <dd>Usar um registro que separe eventos individuais e repetir as medições de distância ao alvo para cada ajuste do centelhador.</dd>
+            </div>
+            <div class="reveal" style="--delay: 180ms">
+              <dt>Avaliar a proteção da fonte e o banco modular</dt>
+              <dd>Validar a proteção contra transitórios de RF e comparar, em condições controladas, configurações com menos placas no banco capacitivo.</dd>
+            </div>
+          </dl>
+          <figure class="photo reveal" style="--delay: 90ms">
+            <img src="assets/fotos/montagem-freecad.jpg" alt="Modelo em FreeCAD da estrutura do protótipo e dos seus compartimentos">
+            <figcaption>Modelo de referência · FreeCAD</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="slide" aria-labelledby="titulo-atendimento">
+        <header class="slide-header">
+          <h2 id="titulo-atendimento">Os objetivos foram atendidos?</h2>
+        </header>
+        <div class="attainment-wrap">
+          <div class="attainment-bar" aria-hidden="true">
+            <span class="bar-done" style="--share: 5"></span>
+            <span class="bar-partial" style="--share: 5"></span>
+            <span class="bar-open" style="--share: 1"></span>
+          </div>
+          <dl class="lesson-list attainment">
+            <div class="status-done reveal">
+              <dt><strong>5</strong> atendidos <small>Objetivos 1 a 5</small></dt>
+              <dd>Revisão das topologias, modelo matemático, dimensionamento, comparação com JavaTC e simulação do transitório.</dd>
+            </div>
+            <div class="status-partial reveal" style="--delay: 80ms">
+              <dt><strong>5</strong> parcialmente atendidos <small>Objetivos 6, 7, 9, 10 e 11</small></dt>
+              <dd>O protótipo operou, mas a caracterização passiva, o decaimento, as descargas e o orçamento de incerteza ficaram parciais.</dd>
+            </div>
+            <div class="status-open reveal" style="--delay: 160ms">
+              <dt><strong>1</strong> não atendido <small>Objetivo 8</small></dt>
+              <dd>A curva experimental de separação modal não foi obtida: faltou medir as duas frequências do conjunto acoplado em cada posição do primário.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="slide slide--dark cover closing" aria-labelledby="titulo-12">
+        <figure class="cover-photo">
+          <video id="closing-video" src="assets/videos/descarga-encerramento.mp4" poster="assets/fotos/descarga-externa-01.jpg" autoplay muted loop playsinline aria-label="Vídeo em loop do protótipo em operação"></video>
+        </figure>
+        <div class="cover-copy">
+          <h2 id="titulo-12">O que o protótipo demonstrou</h2>
+          <ul class="closing-list">
+            <li>Bobina construída e operada.</li>
+            <li>Ressonância medida com e sem terminal, com desvios nominais abaixo de 3%.</li>
+            <li>Alvo a 110 cm atingido repetidamente.</li>
+          </ul>
+          <p class="thanks">Obrigado.</p>
+        </div>
+      </section>
+    </main>
+
+    <nav class="controls" aria-label="Navegação da apresentação" hidden>
+      <div class="controls-brand">Defesa de TCC <small>FEELT · UFU</small></div>
+      <div class="controls-index">
+        <select id="slide-index" aria-label="Ir para o slide"></select>
+        <p id="slide-count" aria-hidden="true"></p>
+      </div>
+      <div class="controls-actions">
+        <button type="button" id="previous-slide" aria-label="Slide anterior" title="Slide anterior (←)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+        </button>
+        <button type="button" id="next-slide" aria-label="Próximo slide" title="Próximo slide (→)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </button>
+        <button type="button" id="fullscreen" aria-label="Tela cheia" aria-pressed="false" title="Tela cheia (F)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+        </button>
+      </div>
+    </nav>
+    <p class="sr-only" id="announcement" role="status"></p>
+  </div>
+</body>
+</html>

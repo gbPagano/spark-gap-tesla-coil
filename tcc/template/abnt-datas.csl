@@ -402,6 +402,19 @@
             <text macro="locators" suffix=". " />
           </group>
         </if>
+        <else-if type="patent">
+          <group delimiter=". " suffix=".">
+            <text macro="author" />
+            <text macro="title" />
+            <text variable="number" />
+            <choose>
+              <if variable="issued">
+                <text macro="issued" prefix="Concessão: " />
+              </if>
+            </choose>
+            <text macro="access" />
+          </group>
+        </else-if>
         <else-if type="map">
           <group>
             <text macro="author" suffix=". " />
