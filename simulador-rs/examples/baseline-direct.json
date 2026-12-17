@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "name": "conditional-direct-ac-migration-not-a-selected-design",
+  "assumptions": [
+    "Baseline for migration only; 20 nF is not a selected or optimal MMC.",
+    "Two primaries on the same 220 V supply; additive AT secondaries with grounded midpoint; auxiliaries excluded.",
+    "Short-circuit equivalents extrapolated as constant beyond the measured range; no identified nonlinear shunt model.",
+    "Repeated I0 readings confirmed by user, but no new waveform, instrument metadata or flux/current curve supplied.",
+    "RF Ls/Cs are the earlier illustrative lumped values, not measured modal parameters or a verified final CAD geometry.",
+    "Parasitics, RF resistances, k, gap threshold and rotor electrical window are unmeasured hypotheses.",
+    "No current rating chosen, no thermal prediction, no safety-gap or protection coordination model.",
+    "Zero stored electrical energy and zero remanence at startup; constant RPM and uniform presentation intervals."
+  ],
+  "supply": {
+    "rms_v": 220.0, "frequency_hz": 60.0, "phase_deg": 0.0, "startup_ramp_s": 0.0,
+    "grid_r_ohm": 0.001, "ballast_r_ohm": 0.0, "ballast_l_h": 0.0,
+    "provenance": "User supply; 1 mOhm grid resistance inherited hypothesis, not measured. No external ballast selected."
+  },
+  "transformers": [
+    {
+      "ratio_at_to_primary": 10.928476232785428, "primary_r_ohm": 1.7,
+      "series_r_referred_at_ohm": 328.43688011902896, "leakage_referred_at_h": 3.308687062267195,
+      "core_loss_r_primary_ohm": 1207.5308428313597,
+      "magnetization": {"kind": "linear", "inductance_h": 0.12482248165391886, "provenance": "Conditional T1 I0/P0 diagnostic in eletrica/estudo-dobrador/entrada-mots.json; not a fitted saturation curve."},
+      "provenance": "T1 individual tests; 2 A primary short-circuit point, not rated current. All leakage placed on AT side as an explicit modeling assumption."
+    },
+    {
+      "ratio_at_to_primary": 10.982142857142858, "primary_r_ohm": 1.7,
+      "series_r_referred_at_ohm": 331.6705197704082, "leakage_referred_at_h": 3.3578015281395945,
+      "core_loss_r_primary_ohm": 1682.5478848008815,
+      "magnetization": {"kind": "linear", "inductance_h": 0.12749126853998016, "provenance": "Conditional T2 I0/P0 diagnostic in eletrica/estudo-dobrador/entrada-mots.json; not a fitted saturation curve."},
+      "provenance": "T2 individual tests; no combined-source or thermal qualification. Series values referred to AT."
+    }
+  ],
+  "doubler": null,
+  "filter": {
+    "per_line_r_ohm": 100.0, "differential_f": 5e-10,
+    "each_source_node_to_ground_f": 1e-10, "each_tank_port_to_ground_f": 1e-11,
+    "provenance": "Inherited hypothetical RF filter, NOT selected components. Direct-AC coincident raw/conditioned nodes receive both stated parasitic capacitors."
+  },
+  "rf": {
+    "cp_f": 2e-8, "ls_h": 0.0220430345, "cs_f": 2.91802849e-11, "k": 0.15,
+    "primary_r_ohm": 0.1, "secondary_r_ohm": 200.0,
+    "primary_self_f": 2e-11, "gap_parallel_f": 1e-11,
+    "primary_to_secondary_frequency_ratio": 1.0,
+    "provenance": "eletrica/estudo-rf/entrada-rf.json: nominal lumped secondary, illustrative losses/parasitics. Primary tuned algebraically, not mechanically selected."
+  },
+  "rotor": {
+    "rpm": 6000.0, "effective_presentations_per_turn": 8,
+    "first_presentation_s": 0.00125, "window_angle_deg": 2.16,
+    "provenance": "Earlier two-rod-end/eight-fixed study: two simultaneous series gaps form ONE presentation. 2.16 degrees is commanded electrical dwell, not measured quenching."
+  },
+  "gap": {"kind": "prescribed", "on_ohm": 1.0, "off_ohm": 1e9, "breakdown_v": 5000.0, "provenance": "Legacy conditional control for comparison; hard conductance transitions, no extinction prediction."},
+  "load": {"kind": "fixed_rc", "resistance_ohm": 2e6, "extra_capacitance_f": 0.0, "provenance": "Legacy substitute load, NOT streamer power or a model of channel width."},
+  "numerics": {
+    "duration_s": 0.701, "observation_start_s": 0.501,
+    "initial_step_s": 1e-8, "min_step_s": 1e-12, "max_step_s": 1e-7,
+    "event_tolerance_s": 1e-9,
+    "relative_tolerance": 1e-4, "voltage_abs_v": 1e-4, "current_abs_a": 1e-8,
+    "flux_abs_vs": 1e-9, "log_g_abs": 1e-6,
+    "newton_relative": 1e-9, "kcl_abs_a": 1e-10, "kvl_abs_v": 1e-7,
+    "max_newton_iterations": 30, "max_attempts": 50000000, "trace_every_s": 1e-6
+  },
+  "primary_budget": {
+    "inside_free_m": 0.18, "tube_outside_m": 0.00635, "free_gap_m": 0.00635,
+    "tuning_reserve_turns": 1, "leads_and_reserve_m": 1.0, "tube_price_per_m_brl": null,
+    "provenance": "Illustrative flat concentric spiral, not final CAD: 1/4 inch tube, free gap one tube diameter, one extra turn for tuning; quote pending."
+  },
+  "current_ratings": []
+}

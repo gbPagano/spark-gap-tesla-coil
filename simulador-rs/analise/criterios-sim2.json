@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "revision": 2,
+  "revision_reason": "Add the 16S5P k=0.30 lossless case that exposed linear residual roundoff stagnation. Numerical limits and resolutions are unchanged; older criteria are preserved in r1 output snapshots.",
+  "scope": "Finite free-tank SIM.2 campaign; not physical uncertainty, validation or operating approval.",
+  "justification": "Target 0.01% energy-scaled trajectory accuracy over the common 1 ms window; energy alone is not an accuracy criterion. Existing coarse smoke results are descriptive and are not retroactively passed by this policy.",
+  "resolutions": [1, 2, 4],
+  "selected_resolution": 4,
+  "maximum_scaled_state_error": 0.0001,
+  "maximum_energy_balance_error": 0.00001,
+  "maximum_cross_signal_error_over_peak": 0.0001,
+  "maximum_identified_frequency_relative_error": 0.0001,
+  "maximum_identified_alpha_relative_error": 0.001,
+  "maximum_lossless_spurious_alpha_per_s": 1.0,
+  "native_refinement_ratio_bounds": [3.7, 4.3],
+  "ngspice_refinement_ratio_bounds": [2.0, 6.0],
+  "reference_eigenvector_condition_limit": 100000000.0,
+  "pilot_ids": [
+    "MMC-16S5P-k030-lossless",
+    "MMC-16S2P-k000-lossless",
+    "MMC-16S2P-k005-lossless",
+    "MMC-16S2P-k015-lossless",
+    "MMC-16S2P-k030-lossless",
+    "MMC-16S3P-k015-same-q",
+    "MMC-16S4P-k015-same-ohms",
+    "MMC-16S5P-k005-same-q",
+    "MMC-16S5P-k030-same-ohms"
+  ],
+  "numerical_controls": "ngspice tolerances remain fixed at reltol=1e-9, abstol=1e-15 A and vntol=1e-12 V while maximum internal step is refined. This does not claim separate tolerance independence.",
+  "storage": "Sequential cases; at least 3 GiB free before each new case; wall time 180 s per Rust invocation; lossless gzip archives of newly generated traces only, verified before removing their uncompressed copies. Previous smoke outputs remain untouched."
+}
