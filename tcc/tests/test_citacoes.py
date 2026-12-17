@@ -40,6 +40,8 @@ SEM_DATA_UNICA: @wilson-design.
 
 MESMO_ANO: @freau2000-nst-static-rotary @freau2000-nst-input-voltage.
 
+PATENTE: @tesla1891-lighting.
+
 #bibliography("referencias.yml", style: "abnt-datas.csl",
   title: [REFERENCIAS], full: false)
 """,
@@ -92,6 +94,14 @@ MESMO_ANO: @freau2000-nst-static-rotary @freau2000-nst-input-voltage.
         self.assertIn("SEM_DATA_UNICA: (Wilson, [S.d.]).", self.body)
         self.assertIn("Tesla Coil Design. [S.d.].", self.bibliography)
         self.assertNotRegex(self.bibliography, r"Tesla Coil Design\. \[S\.d\.\][a-z]")
+
+    def test_patente_mostra_numero_e_concessao_sem_virgula_solteira(self):
+        self.assertIn("PATENTE: (Tesla, 1891).", self.body)
+        self.assertIn(
+            "TESLA, Nikola. System of electric lighting. US 454622 A. "
+            "Concessão: 23 jun. 1891. Disponível em:",
+            self.bibliography,
+        )
 
 
 if __name__ == "__main__":

@@ -10,13 +10,10 @@
 
 ## Arquivos
 
-- `virtualbrain-ressonancia-11m50-12m28.mp4`: 1920 × 1080, H.264, áudio original AAC, sem alterar a velocidade ou recortar a imagem.
-- `virtualbrain-ressonancia-poster.jpg`: quadro aos 15 segundos do trecho (12:05 do original), usado antes da reprodução e na impressão.
-- `virtualbrain-ressonancia-pt-BR.vtt`: tradução auxiliar do trecho, feita a partir da transcrição automática em inglês e oferecida como legenda opcional. Não é legenda oficial do canal.
 - `virtualbrain-ressonancia-20s-38s.gif`: recorte de 18 segundos, 960 × 540, 12 quadros por segundo, repetição infinita e sem áudio; é o arquivo exibido no slide.
 - `virtualbrain-ressonancia-gif-poster.jpg`: quadro dos 22 segundos do MP4, usado na impressão e com preferência por movimento reduzido.
 
-O MP4, o poster anterior e o VTT são mantidos como material de origem, mas não são carregados no slide atual. O VTT corresponde ao recorte anterior completo, não ao GIF.
+O recorte original em MP4, seu poster e a tradução auxiliar em VTT foram arquivados fora do repositório. A tradução foi feita a partir da transcrição automática em inglês e corresponde ao recorte de 38 segundos, não ao GIF.
 
 O GIF é reproduzido automaticamente em loop, sem controles, áudio ou dependência de conexão ao YouTube. Para movimento reduzido e impressão, utiliza-se o quadro estático. A documentação do vídeo não implica reprodução do áudio no slide atual.
 
