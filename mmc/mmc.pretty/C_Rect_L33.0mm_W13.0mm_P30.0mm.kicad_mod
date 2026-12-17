@@ -1,0 +1,170 @@
+(footprint "C_Rect_L33.0mm_W13.0mm_P30.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "C, Rect series, Radial, pin pitch=27.50mm, length*width=33*13mm^2, Capacitor, http://www.wima.com/EN/WIMA_MKS_4.pdf")
+	(tags "C Rect series Radial pin pitch 27.50mm length 33mm width 13mm Capacitor")
+	(property "Reference" "C1"
+		(at 13.75 -7.75 0)
+		(layer "F.SilkS")
+		(uuid "813619ee-2c2e-4245-909e-47477f0d1ac3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "C"
+		(at 13.75 7.75 0)
+		(layer "F.Fab")
+		(uuid "5863f99e-8b56-4d32-999e-5e208793d178")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8a6686c-8117-4d1f-a481-d07b00d403f2")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Unpolarized capacitor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "636b22ff-956f-4428-ab8f-1e85397d9b54")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "capacitor/THT/other"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d0c44e99-eb56-469b-9954-ad7449d3ca88")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "C_*")
+	(sheetname "/")
+	(sheetfile "mmc.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.87 -6.62)
+		(end 30.37 -6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2366fa4c-b055-47af-952d-f3e7f99274a7")
+	)
+	(fp_line
+		(start -2.87 6.62)
+		(end -2.87 -6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "afe04707-c462-4e4b-b246-b6d2ccb6481c")
+	)
+	(fp_line
+		(start 30.37 -6.62)
+		(end 30.37 6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c5de2bea-a923-4bdd-b8a6-3b233028cb01")
+	)
+	(fp_line
+		(start 30.37 6.62)
+		(end -2.87 6.62)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b0c0844f-894c-477c-98f3-6f4d9e1a071e")
+	)
+	(fp_rect
+		(start -3 -6.75)
+		(end 30.5 6.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "54f7f11c-4548-4d36-8cfd-fdfaf4779a2b")
+	)
+	(fp_rect
+		(start -2.75 -6.5)
+		(end 30.25 6.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e6cf6cd7-bb00-401a-bf7d-17991b3e4254")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 13.75 0 0)
+		(layer "F.Fab")
+		(uuid "f49f3471-4ad0-4e54-aa60-1a407a738b80")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -1.25 0)
+		(size 2.4 2.4)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "63425a48-1871-4305-b369-fbb9c1b8516e")
+	)
+	(pad "2" thru_hole circle
+		(at 28.75 0)
+		(size 2.4 2.4)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5a589162-c294-447c-92d6-3a4dbe6df722")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L33.0mm_W13.0mm_P27.50mm_MKS4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
