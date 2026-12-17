@@ -4,7 +4,7 @@ set -e
 FILE="${1:-main.typ}"
 PDF="${FILE%.typ}.pdf"
 
-typst compile "$FILE"
+typst compile --pdf-standard a-2b "$FILE"
 zathura "$PDF" &
 
-typst watch "$FILE"
+typst watch --pdf-standard a-2b "$FILE"
