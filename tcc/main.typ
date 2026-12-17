@@ -34,11 +34,6 @@
     jornada, agradeço pelo suporte, pelo incentivo e pelas muitas horas que
     dedicaram a me ajudar.
   ],
-  epigrafe: [
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-
-    *TODO*
-  ],
   resumo: [
     Este trabalho avalia em que medida o modelo linear de circuitos ressonantes
     magneticamente acoplados prevê as frequências de oscilação de uma bobina de
@@ -113,7 +108,8 @@
   ),
   // Conversão vetorial do PDF oficial em tcc/ficha-catalografica.pdf.
   ficha: "../assets/ficha-catalografica.svg",
-  // A folha de aprovação depende dos dados oficiais da banca.
+  // Páginas oficiais de tcc/ata-defesa.pdf, convertidas para SVG para o PDF/A.
+  aprovacao: ("../assets/ata-defesa-1.svg", "../assets/ata-defesa-2.svg"),
 )
 
 = Introdução
@@ -983,12 +979,11 @@ captura e do processamento interno empregado pela câmera.
 
 == Tratamento, rastreabilidade e preservação dos dados
 
-A preservação dos dados e das rotinas de cálculo foi organizada nas revisões
-documentais SIM.3 e CAR.4, que arquivam as previsões nominais, os registros de
-bancada disponíveis e os scripts de processamento, acompanhados de manifestos
-SHA-256 para verificação de integridade. No Apêndice D, discriminam-se os dados
-efetivamente empregados nos cálculos atualizados e as grandezas inferidas por
-ajuste. Em consonância com o princípio de explicitar a procedência dos
+As previsões nominais, os registros de bancada disponíveis e os scripts de
+processamento foram arquivados com manifestos SHA-256 para verificação de
+integridade. No Apêndice D, discriminam-se os dados efetivamente empregados nos
+cálculos atualizados e as grandezas inferidas por ajuste. Em consonância com o
+princípio de explicitar a procedência dos
 resultados #cite(<jcgm100-2008>, supplement: [seção 7]), mesmo os registros
 experimentais incompletos e as leituras excluídas de comparações quantitativas
 foram preservados com a descrição explícita de suas limitações.
@@ -2384,7 +2379,7 @@ previstos e medidos.
 
 #abnt-tabela(
   title: [Estimativas de acoplamento por altura relativa do primário],
-  source: [Elaboração própria a partir das leituras 15 a 18 da revisão CAR.4 r01 (2026).],
+  source: [Elaboração própria a partir das leituras da @tab-apendice-leituras-acoplamento (2026).],
   columns: (1.1fr, 1.3fr, 1fr, 1.2fr),
   table.hline(),
   table.header([Altura (mm)], [$abs(M)$ por série (µH)], [$k$ por série], [$k$ por aberto/curto]),
@@ -3804,7 +3799,8 @@ atenuação obtida quanto a coordenação com os canais de proteção de alta te
   #subtitulo-apendice[Rastreabilidade dos arquivos e reprodução computacional]
 
   Os dados e as rotinas usados nas verificações desta seção estarão disponíveis
-  no repositório Git do projeto: *[inserir endereço do repositório]*.
+  no repositório Git do projeto:
+  #link("https://github.com/gbPagano/spark-gap-tesla-coil").
 
   A verificação automatizada do JavaTC conferiu 80 campos das saídas dos quatro
   casos nominais descritos no Apêndice A. Na análise transitória, o

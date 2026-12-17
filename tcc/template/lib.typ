@@ -24,9 +24,8 @@
   ficha: none,
   ficha-nota: none,
   errata: none,
-  // Folha de aprovação (§4.2.1.3, obrigatória): dicionário com `area`
-  // (opcional), `local-data` (opcional) e `banca` — lista de trios
-  // (nome, titulação/função, instituição). Ver `folha-aprovacao` em pretextuais.typ.
+  // Aprovação (§4.2.1.3): caminhos das páginas oficiais da ata ou dicionário
+  // com `area`, `local-data` e `banca`. Ver `folha-aprovacao` em pretextuais.typ.
   aprovacao: none,
   dedicacao: none,
   agradecimentos: none,

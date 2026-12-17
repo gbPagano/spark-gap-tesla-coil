@@ -3328,6 +3328,8 @@ csl-abnt:
   language: pt-BR
   url: { value: "https://raw.githubusercontent.com/citation-style-language/styles/master/associacao-brasileira-de-normas-tecnicas.csl", date: 2026-10-12 }
 
+# Leitura dirigida à estrutura, à folha de aprovação e às regras de
+# apresentação e paginação na cópia da UFSM; sem leitura integral.
 abnt14724-2024:
   type: Report
   author: { name: "Associação Brasileira de Normas Técnicas" }
@@ -3336,6 +3338,7 @@ abnt14724-2024:
   edition: "4, versão corrigida em 01/04/2025"
   publisher: "ABNT"
   language: pt-BR
+  url: { value: "https://ufsm.br/app/uploads/sites/954/2026/09/14.724_versao-2024_apresentacao-trab-academicos.pdf", date: 2026-12-17 }
 
 abnt10520-2023:
   type: Report
@@ -3520,6 +3523,36 @@ ufu-ducere-autoarquivamento-tcc-tcr:
   language: pt-BR
   url: { value: "https://bibliotecas.ufu.br/sites/bibliotecas.ufu.br/files/media/documento/autoarquivamento-de-tcc-e-tcr-f87436c03ddc.pdf", date: 2026-12-15 }
 
+# Tutorial do SISBI vinculado ao depósito de pós-graduação na página de
+# submissão. Consulta às instruções de junção e de conversão final em PDF/A;
+# não prescreve redimensionamento das páginas originais.
+ufu-ducere-incluir-organizar-pdf:
+  type: Report
+  author: { name: "Universidade Federal de Uberlândia. Sistema de Bibliotecas" }
+  title: "Tutorial incluir e organizar PDF: ata de defesa e ficha catalográfica"
+  language: pt-BR
+  url: { value: "https://bibliotecas.ufu.br/sites/bibliotecas.ufu.br/files/media/documento/tutorial-incluir-organizar-pdf-9058eed850c2.pdf", date: 2026-12-17 }
+
+# Consulta aos arts. 1º e 3º, para distinguir a obrigação da pós-graduação
+# do fluxo de depósito do TCC de graduação.
+ufu-propp-portaria-270-2026:
+  type: Report
+  author: { name: "Universidade Federal de Uberlândia. Pró-Reitoria de Pesquisa e Pós-Graduação" }
+  title: "Portaria PROPP nº 270, de 24 de setembro de 2026"
+  date: 2026-09-24
+  language: pt-BR
+  url: { value: "https://ppggb.ibtec.ufu.br/sites/novo.ppggb.ibtec.ufu.br/files/media/document/portaria_270_-_uso_inteligencia_artificial_-_ia.pdf", date: 2026-12-17 }
+
+# Consulta à portaria geral da Reitoria, que institui recomendações de uso
+# ético de IA. Não estabelece página pré-textual para TCCs.
+ufu-reito-portaria-539-2026:
+  type: Report
+  author: { name: "Universidade Federal de Uberlândia. Reitoria" }
+  title: "Portaria REITO nº 539, de 24 de agosto de 2026"
+  date: 2026-08-24
+  language: pt-BR
+  url: { value: "https://propp.ufu.br/sites/propp.ufu.br/files/sei_7637041_portaria_539.pdf", date: 2026-12-17 }
+
 # Documento vinculado à página de instruções do Ducere, datado no rodapé.
 # Consultadas as seções sobre preparação do arquivo da graduação e da pós.
 ufu-ducere-instrucoes-discentes:
@@ -3552,6 +3585,30 @@ goulart2026-caracterizacao-harmonica:
   publisher: { name: "Universidade Federal de Uberlândia", location: "Uberlândia" }
   language: pt-BR
   url: { value: "https://repositorio.ufu.br/handle/123456789/48472", date: 2026-12-15 }
+
+# Exemplo da mesma coleção: verificação das páginas físicas 3–6 (ficha,
+# ata do SEI em duas páginas e folha de aprovação própria), sem leitura técnica.
+soares2025-caracterizacao-estacao-recarga:
+  type: Thesis
+  author: "Soares, Juliana Lopes Tanus"
+  title: "Caracterização de uma estação de recarga de veículos elétricos para estudos de fluxo de potência: um estudo de caso real"
+  date: 2025
+  genre: "Trabalho de Conclusão de Curso (Graduação em Engenharia Elétrica)"
+  publisher: { name: "Universidade Federal de Uberlândia", location: "Uberlândia" }
+  language: pt-BR
+  url: { value: "https://repositorio.ufu.br/handle/123456789/47808", date: 2026-12-17 }
+
+# Segundo exemplo da mesma coleção: conferidas a ata em duas páginas e a
+# folha de aprovação própria na sequência, sem leitura técnica.
+geraldo-neto2025-desempenho-medidores:
+  type: Thesis
+  author: "Geraldo Neto, Guilherme Guido"
+  title: "Análise de desempenho de medidores de energia ativa e reativa em condições não senoidais"
+  date: 2025
+  genre: "Trabalho de Conclusão de Curso (Graduação em Engenharia Elétrica)"
+  publisher: { name: "Universidade Federal de Uberlândia", location: "Uberlândia" }
+  language: pt-BR
+  url: { value: "https://repositorio.ufu.br/handle/123456789/45501", date: 2026-12-17 }
 
 # Portal do SISBI: consultado o resumo oficial sobre obrigatoriedade do
 # depósito e responsabilidades; o PDF da portaria não estava disponível no link.

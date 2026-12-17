@@ -30,25 +30,28 @@
   )
 }
 
+// Compensa as margens superior e esquerda para reproduzir a página A4 inteira.
+// A conversão para SVG permite exportar em PDF/A com o layout oficial.
+#let _pagina-oficial(arquivo) = {
+  nova-pagina()
+  place(
+    top + left,
+    dx: -3cm,
+    dy: -3cm,
+    image(arquivo, width: 21cm, height: 29.7cm),
+  )
+}
+
 // ---- B1. Ficha catalográfica ----------------------------------------------
 // §4.2.1.1.2: no VERSO da folha de rosto (em formato eletrônico, imediatamente
 // após a página de rosto). §5.3: NÃO pode ser contada nem numerada.
 // A ficha oficial entra em página inteira. Quando passada como conteúdo
 // em vez de um caminho de arquivo, usa o quadro do modelo da Biblioteca UFU.
 #let ficha-catalografica(ficha, nota: none) = {
-  // `weak: true` porque a folha de rosto já termina em quebra de página: sem
-  // isto seria criada uma página fantasma entre ela e a ficha (validado).
-  pagebreak(weak: true)
   if type(ficha) == str {
-    // O SVG de página inteira mantém o layout oficial na exportação em PDF/A.
-    // Compensa as margens superior e esquerda para começar no canto da folha.
-    place(
-      top + left,
-      dx: -3cm,
-      dy: -3cm,
-      image(ficha, width: 21cm, height: 29.7cm),
-    )
+    _pagina-oficial(ficha)
   } else {
+    nova-pagina()
     block(
       width: 100%,
       inset: (left: 0.5cm, right: 0.5cm),
@@ -94,8 +97,9 @@
 // §5.2: a natureza do trabalho é alinhada do meio da mancha gráfica até a
 // margem direita — mesmo tratamento da folha de rosto. Não tem título
 // (§5.2.3 não o lista).
-// `dados` é um dicionário com `local-data` (opcional), `area` (opcional) e
-// `banca` — lista de trios (nome, titulação/função, instituição).
+// `dados` recebe os caminhos das páginas oficiais da ata ou um dicionário com
+// `local-data` (opcional), `area` (opcional) e `banca` — lista de trios
+// (nome, titulação/função, instituição).
 #let folha-aprovacao(
   autores: (),
   titulo: none,
@@ -103,6 +107,13 @@
   natureza: none,
   dados: (:),
 ) = {
+  if type(dados) == array {
+    for arquivo in dados {
+      _pagina-oficial(arquivo)
+    }
+    return
+  }
+
   let local-data = dados.at("local-data", default: none)
   let area = dados.at("area", default: none)
   let banca = dados.at("banca", default: ())
