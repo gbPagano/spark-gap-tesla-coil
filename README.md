@@ -1,14 +1,14 @@
+
+
+
+
 # Bobina de Tesla com centelhador rotativo
 
 A bobina de Tesla com centelhador rotativo (*rotary spark-gap Tesla coil*) foi modelada, construída e testada em um TCC de Engenharia Elétrica na Universidade Federal de Uberlândia (UFU). O trabalho compara as frequências previstas pelo modelo de circuitos ressonantes acoplados com as medições de bancada.
 
 ## Vídeo do protótipo em operação
 
-<a href="tcc/assets/videos/descarga-encerramento.mp4">
-  <img src="tcc/assets/fotos/descarga-externa-01.jpg" alt="Assistir ao vídeo do protótipo: descargas elétricas partem do terminal da bobina de Tesla" width="420">
-</a>
-
-[Ver o vídeo (MP4, 38 s)](tcc/assets/videos/descarga-encerramento.mp4)
+https://github.com/user-attachments/assets/3a326a06-a130-4aa3-a4d4-bed4d8adb172
 
 ## Montagem no FreeCAD
 
