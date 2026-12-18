@@ -19,6 +19,7 @@ https://github.com/user-attachments/assets/3a326a06-a130-4aa3-a4d4-bed4d8adb172
 ## Arquivos do projeto
 
 - [Monografia](tcc/main.typ) em Typst, com o modelo, os métodos de ensaio e a discussão dos resultados.
+- [Vídeo da apresentação do TCC no YouTube](https://youtu.be/miuWAcqxqMs?si=N8BB_Ox4BVkpkGZM).
 - [Slides da defesa](tcc/defesa.html) em HTML. Abra o arquivo no navegador a partir de uma cópia local do repositório.
 - [Projeto mecânico](freecad/): montagem e modelos das peças em FreeCAD.
 - [Banco de capacitores (MMC)](mmc/): esquemático e placa no KiCad, com os registros de medição.
